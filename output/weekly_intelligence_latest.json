@@ -1,62 +1,62 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22T20:46:51.013249Z",
+  "generated_at": "2026-11-29T21:53:06.384297Z",
   "week_range": [
-    "2026-11-15",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
   ],
   "patterns": {
-    "total": 361,
-    "validated_count": 12,
-    "preliminary_count": 80,
-    "emerging_count": 269,
-    "total_resolved_signals": 509,
+    "total": 359,
+    "validated_count": 13,
+    "preliminary_count": 84,
+    "emerging_count": 262,
+    "total_resolved_signals": 489,
     "baselines": {
       "UP_TRI": {
-        "wr": 39.5,
-        "avg_pnl": -0.07,
-        "n": 456,
-        "wins": 180,
-        "losses": 276
+        "wr": 41.1,
+        "avg_pnl": 0.06,
+        "n": 435,
+        "wins": 179,
+        "losses": 256
       },
       "BULL_PROXY": {
-        "wr": 39.6,
-        "avg_pnl": -0.01,
-        "n": 53,
-        "wins": 21,
+        "wr": 40.7,
+        "avg_pnl": 0.14,
+        "n": 54,
+        "wins": 22,
         "losses": 32
       }
     },
     "top_validated": [
       {
         "id": "regime=Bull_sector=Bank_grade=B",
-        "wr": 66.7,
-        "n": 33,
-        "edge": 27.2,
+        "wr": 67.6,
+        "n": 37,
+        "edge": 26.5,
         "direction": "positive",
-        "insight": "Bull regime + Bank sector + Grade B outperforms UP_TRI baseline by 27.2pp (66.7% WR in 33 trades)"
+        "insight": "Bull regime + Bank sector + Grade B outperforms UP_TRI baseline by 26.5pp (67.6% WR in 37 trades)"
       },
       {
         "id": "regime=Bull_sector=Bank_age=0",
-        "wr": 64.0,
-        "n": 25,
-        "edge": 24.5,
+        "wr": 65.5,
+        "n": 29,
+        "edge": 24.4,
         "direction": "positive",
-        "insight": "Bull regime + Bank sector + age=0 outperforms UP_TRI baseline by 24.5pp (64.0% WR in 25 trades)"
+        "insight": "Bull regime + Bank sector + age=0 outperforms UP_TRI baseline by 24.4pp (65.5% WR in 29 trades)"
       },
       {
         "id": "regime=Bull_sector=Bank",
-        "wr": 63.9,
-        "n": 36,
-        "edge": 24.4,
+        "wr": 65.0,
+        "n": 40,
+        "edge": 23.9,
         "direction": "positive",
-        "insight": "Bull regime + Bank sector outperforms UP_TRI baseline by 24.4pp (63.9% WR in 36 trades)"
+        "insight": "Bull regime + Bank sector outperforms UP_TRI baseline by 23.9pp (65.0% WR in 40 trades)"
       }
     ]
   },
   "proposals": {
-    "total": 192,
-    "pending_count": 153,
+    "total": 196,
+    "pending_count": 157,
     "approved_count": 0,
     "already_active_count": 4,
     "rejected_count": 30,
@@ -66,9 +66,9 @@
         "action": "kill",
         "target_signal": "UP_TRI",
         "target_sector": null,
-        "wr": 20.0,
-        "n": 25,
-        "edge": -19.5
+        "wr": 22.7,
+        "n": 22,
+        "edge": -18.4
       },
       {
         "id": "prop_128",
@@ -77,60 +77,60 @@
         "target_sector": "Energy",
         "wr": 24.2,
         "n": 33,
+        "edge": -16.9
+      },
+      {
+        "id": "prop_130",
+        "action": "warn",
+        "target_signal": null,
+        "target_sector": "Energy",
+        "wr": 25.0,
+        "n": 36,
+        "edge": -16.1
+      },
+      {
+        "id": "prop_131",
+        "action": "warn",
+        "target_signal": null,
+        "target_sector": "Energy",
+        "wr": 25.0,
+        "n": 36,
+        "edge": -16.1
+      },
+      {
+        "id": "prop_142",
+        "action": "warn",
+        "target_signal": null,
+        "target_sector": "Metal",
+        "wr": 25.8,
+        "n": 31,
         "edge": -15.3
-      },
-      {
-        "id": "prop_073",
-        "action": "kill",
-        "target_signal": null,
-        "target_sector": "FMCG",
-        "wr": 10.0,
-        "n": 10,
-        "edge": -29.5
-      },
-      {
-        "id": "prop_186",
-        "action": "kill",
-        "target_signal": null,
-        "target_sector": "Pharma",
-        "wr": 10.0,
-        "n": 10,
-        "edge": -29.5
-      },
-      {
-        "id": "prop_075",
-        "action": "kill",
-        "target_signal": null,
-        "target_sector": "FMCG",
-        "wr": 10.0,
-        "n": 10,
-        "edge": -29.5
       }
     ]
   },
   "contra": {
-    "total": 741,
-    "resolved": 732,
-    "pending": 9,
-    "wr": 54.4,
-    "avg_pnl": 0.85,
+    "total": 799,
+    "resolved": 737,
+    "pending": 62,
+    "wr": 54.3,
+    "avg_pnl": 0.84,
     "unlocked": true,
     "unlock_threshold": 30,
     "recent_3": [
       {
-        "symbol": "CYIENT",
+        "symbol": "POWERGRID",
         "outcome": "CONTRA_WIN",
-        "pnl": 1.26
+        "pnl": 3.1
       },
       {
-        "symbol": "BATAINDIA",
+        "symbol": "AJANTPHARM",
+        "outcome": "CONTRA_WIN",
+        "pnl": 0.54
+      },
+      {
+        "symbol": "OIL",
         "outcome": "CONTRA_LOSS",
-        "pnl": -2.78
-      },
-      {
-        "symbol": "CYIENT",
-        "outcome": "CONTRA_WIN",
-        "pnl": 2.87
+        "pnl": -0.95
       }
     ]
   },
@@ -139,19 +139,19 @@
     "regime_distribution": {
       "Bull": 5
     },
-    "avg_slope": 0.02879,
-    "avg_ret20": 10.52,
+    "avg_slope": 0.03293,
+    "avg_ret20": 12.9,
     "latest": {
-      "date": "2026-11-20",
+      "date": "2026-11-27",
       "regime": "Bull",
-      "slope": 0.032637,
-      "ret20": 12.46,
+      "slope": 0.032511,
+      "ret20": 14.03,
       "above_ema50": true
     }
   },
   "health": {
     "overall": "warn",
-    "last_validated": "2026-11-20T10:06:01.194551+00:00",
+    "last_validated": "2026-11-27T10:05:58.492754+00:00",
     "checks_passed": 5,
     "checks_failed": 2
   },
@@ -173,8 +173,8 @@
     ]
   },
   "suggestions": [
-    "\ud83d\udcdd 153 rule proposal(s) awaiting your review. Use /approve_rule <id> to apply.",
-    "\ud83d\udd2c 12 validated patterns found. Review top items above.",
+    "\ud83d\udcdd 157 rule proposal(s) awaiting your review. Use /approve_rule <id> to apply.",
+    "\ud83d\udd2c 13 validated patterns found. Review top items above.",
     "\ud83c\udf21 Market classified Bull every day this week. If signal WR diverges from this, classifier may need recalibration."
   ]
 }
