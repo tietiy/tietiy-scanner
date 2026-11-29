@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-11-28",
+  "as_of_date": "2026-11-29",
   "_metadata": {
     "stability_classifier": "stable if same regime ≥5 of last 5 trading days; shifting if any regime change in last 7 trading days; unclear otherwise",
     "source_files": [
@@ -10,10 +10,10 @@
       {
         "level": "warn",
         "code": "weekly_intel_stale",
-        "message": "weekly_intelligence dated 2026-11-20; 8 days stale",
+        "message": "weekly_intelligence dated 2026-11-20; 9 days stale",
         "context": {
           "source_date": "2026-11-20",
-          "age_days": 8
+          "age_days": 9
         }
       }
     ]
@@ -34,10 +34,10 @@
     "above_ema50": true,
     "source_date": "2026-11-20"
   },
-  "weekly_intelligence_age_days": 8,
+  "weekly_intelligence_age_days": 9,
   "transition_evidence": [],
   "_ext": {},
   "schema_version": 1,
   "view_name": "regime_watch",
-  "generated_at": "2026-11-28T22:01:11.077661+05:30"
+  "generated_at": "2026-11-29T22:01:03.827616+05:30"
 }
