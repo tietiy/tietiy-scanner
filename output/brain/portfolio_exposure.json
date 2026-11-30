@@ -1,69 +1,100 @@
 {
-  "as_of_date": "2026-11-29",
+  "as_of_date": "2026-11-30",
   "_metadata": {
     "concentration_threshold_share": 0.1,
     "regime_concentration_threshold_share": 0.8,
     "primary_source": "bridge_state_history/<as_of_date>_EOD.json",
     "fallback_source": "signal_history.json (filter outcome==OPEN)",
-    "active_source": "fallback",
-    "warnings": [
-      {
-        "level": "warn",
-        "code": "eod_archive_missing",
-        "message": "bridge L4 archive missing for 2026-11-29; falling back to signal_history filter",
-        "context": {
-          "expected_path": "output/bridge_state_history/2026-11-29_EOD.json"
-        }
-      }
-    ]
+    "active_source": "primary",
+    "warnings": []
   },
-  "total_open": 61,
+  "total_open": 7,
   "by_signal_type": {
-    "UP_TRI": 54,
-    "DOWN_TRI": 3,
-    "BULL_PROXY": 3,
-    "UP_TRI_SA": 1
+    "UP_TRI": 5,
+    "BULL_PROXY": 2
   },
   "by_sector": {
-    "CapGoods": 8,
-    "Bank": 13,
-    "FMCG": 4,
-    "Chem": 7,
-    "Health": 1,
-    "IT": 8,
-    "Metal": 5,
-    "Auto": 3,
-    "Pharma": 3,
-    "Other": 3,
-    "Energy": 1,
-    "Infra": 4,
-    "Consumer": 1
+    "Bank": 1,
+    "Chem": 1,
+    "IT": 1,
+    "CapGoods": 1,
+    "Auto": 1,
+    "Pharma": 2
   },
   "by_regime": {
-    "Choppy": 31,
-    "Bull": 18,
-    "Bear": 12
+    "Bull": 7
   },
   "regime_concentration": {
-    "triggered": false,
+    "triggered": true,
     "threshold": 0.8,
-    "observed": 0.5082,
-    "axis": "by_regime"
+    "observed": 1.0,
+    "axis": "by_regime",
+    "dominant_regime": "Bull"
   },
   "concentrations": [
     {
-      "concentration_label": "UP_TRI × Choppy × Bank",
+      "concentration_label": "BULL_PROXY × Bull × Pharma",
+      "concentration_filter": {
+        "signal_type": "BULL_PROXY",
+        "regime": "Bull",
+        "sector": "Pharma"
+      },
+      "count": 2,
+      "share": 0.2857
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × Bank",
       "concentration_filter": {
         "signal_type": "UP_TRI",
-        "regime": "Choppy",
+        "regime": "Bull",
         "sector": "Bank"
       },
-      "count": 7,
-      "share": 0.1148
+      "count": 1,
+      "share": 0.1429
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × Chem",
+      "concentration_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull",
+        "sector": "Chem"
+      },
+      "count": 1,
+      "share": 0.1429
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × IT",
+      "concentration_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull",
+        "sector": "IT"
+      },
+      "count": 1,
+      "share": 0.1429
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × CapGoods",
+      "concentration_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull",
+        "sector": "CapGoods"
+      },
+      "count": 1,
+      "share": 0.1429
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × Auto",
+      "concentration_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull",
+        "sector": "Auto"
+      },
+      "count": 1,
+      "share": 0.1429
     }
   ],
   "_ext": {},
   "schema_version": 1,
   "view_name": "portfolio_exposure",
-  "generated_at": "2026-11-29T22:01:03.828620+05:30"
+  "generated_at": "2026-11-30T22:01:16.005340+05:30"
 }
