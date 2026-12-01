@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:05:58.882380+00:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T10:06:01.760843+00:00",
+  "date": "2026-12-01",
   "trading_day": true,
   "overall": "warn",
   "checks": {
@@ -10,20 +10,20 @@
       "note": "Scanned 188 stocks, 0 signals"
     },
     "open_validate": {
-      "status": "ok",
-      "note": "No signals entering today"
+      "status": "warn",
+      "note": "open_prices.date=2026-11-30 not today"
     },
     "eod_update": {
       "status": "warn",
-      "note": "No symbol has 2026-11-30 data yet"
+      "note": "No symbol has 2026-12-01 data yet"
     },
     "outcome_eval": {
       "status": "ok",
-      "note": "546 records, 59 pending, 487 resolved"
+      "note": "532 records, 57 pending, 475 resolved"
     },
     "pattern_miner": {
       "status": "ok",
-      "note": "358 patterns (V:16 P:81)"
+      "note": "357 patterns (V:16 P:88)"
     },
     "rule_proposer": {
       "status": "ok",
@@ -31,7 +31,7 @@
     },
     "contra_tracker": {
       "status": "ok",
-      "note": "813 shadows (R:737 P:76) \u2014 fresh today"
+      "note": "821 shadows (R:737 P:84) \u2014 fresh today"
     }
   },
   "alerts": []
