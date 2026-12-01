@@ -1,26 +1,202 @@
 {
   "schema_version": 1,
-  "phase": "POST_OPEN",
+  "phase": "EOD",
   "phase_status": "DEGRADED",
-  "phase_timestamp": "2026-12-01T04:10:59.935414+00:00",
+  "phase_timestamp": "2026-12-01T10:31:10.120722+00:00",
   "market_date": "2026-12-01",
   "banner": {
     "state": "DEGRADED",
     "color": "orange",
-    "message": "LIVE — partial data",
-    "subtext": "no signals today"
+    "message": "EOD — partial data",
+    "subtext": "2 resolved (1 won, 1 stopped)"
   },
   "summary": {
-    "total_signals_today": 0,
-    "buckets": {
-      "TAKE_FULL": 0,
-      "TAKE_SMALL": 0,
-      "WATCH": 0,
-      "SKIP": 0
+    "total_resolutions_today": 2,
+    "outcomes": {
+      "TARGET_HIT": 0,
+      "STOP_HIT": 0,
+      "DAY6_WIN": 1,
+      "DAY6_LOSS": 1,
+      "DAY6_FLAT": 0
     },
-    "open_positions_count": 5
+    "win_count": 1,
+    "loss_count": 1,
+    "flat_count": 0,
+    "total_pnl_pct": -0.23,
+    "open_positions_count": 5,
+    "pattern_updates": [
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_001",
+        "signal": "UP_TRI",
+        "sector": "Auto",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.6,
+        "window_wins": 6,
+        "window_losses": 4,
+        "window_oldest_date": "2026-10-08",
+        "window_newest_date": "2026-11-11",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_001: UP_TRI × Auto × Bear, last-10 WR 60% (6/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_002",
+        "signal": "UP_TRI",
+        "sector": "FMCG",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.3,
+        "window_wins": 3,
+        "window_losses": 7,
+        "window_oldest_date": "2026-10-01",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_002: UP_TRI × FMCG × Bear, last-10 WR 30% (3/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_005",
+        "signal": "UP_TRI",
+        "sector": "Pharma",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.4,
+        "window_wins": 4,
+        "window_losses": 6,
+        "window_oldest_date": "2026-10-05",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_005: UP_TRI × Pharma × Bear, last-10 WR 40% (4/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_006",
+        "signal": "UP_TRI",
+        "sector": "Infra",
+        "regime": "Bear",
+        "current_tier": "B",
+        "window_size": 10,
+        "window_wr": 0.6,
+        "window_wins": 6,
+        "window_losses": 4,
+        "window_oldest_date": "2026-10-08",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_006: UP_TRI × Infra × Bear, last-10 WR 60% (6/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_007",
+        "signal": "BULL_PROXY",
+        "sector": null,
+        "regime": "Bear",
+        "current_tier": "B",
+        "window_size": 10,
+        "window_wr": 0.5,
+        "window_wins": 5,
+        "window_losses": 5,
+        "window_oldest_date": "2026-10-07",
+        "window_newest_date": "2026-11-06",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_007: BULL_PROXY × any × Bear, last-10 WR 50% (5/10) — below 70% floor"
+      }
+    ]
   },
-  "signals": [],
+  "signals": [
+    {
+      "sdr_id": "sdr_2026-12-01_EOD_RECLTD_UP_TRI",
+      "signal_id": "2026-11-20-RECLTD-UP_TRI",
+      "phase": "EOD",
+      "phase_timestamp": "2026-12-01T10:31:10.109826+00:00",
+      "market_date": "2026-12-01",
+      "symbol": "RECLTD",
+      "signal_type": "UP_TRI",
+      "direction": "LONG",
+      "sector": "Bank",
+      "regime": "Bull",
+      "age_days": 0,
+      "signal_date": "2026-11-20",
+      "outcome_date": "2026-12-01",
+      "is_sa_variant": false,
+      "origin": null,
+      "outcome": {
+        "outcome": "DAY6_WIN",
+        "result": "EXITED",
+        "exit_type": "DAY6_WIN",
+        "outcome_price": 301.8,
+        "pnl_pct": 0.94,
+        "r_multiple": 0.11,
+        "mae_pct": 2.31,
+        "mfe_pct": 2.01,
+        "days_to_outcome": 6,
+        "failure_reason": "Gradual move to target — held through full window"
+      },
+      "trade_plan": {
+        "scan_price": 299.0,
+        "actual_open": null,
+        "entry": 299.0,
+        "stop": 273.67,
+        "target": 349.66,
+        "outcome_price": 301.8,
+        "atr": 8.23,
+        "score": 7
+      },
+      "evidence": {},
+      "audit": {
+        "composed_by_version": "bridge_v1.0.0",
+        "compose_phase_timestamp": "2026-12-01T10:31:10.109837+00:00"
+      }
+    },
+    {
+      "sdr_id": "sdr_2026-12-01_EOD_VINATIORGA_UP_TRI",
+      "signal_id": "2026-11-20-VINATIORGA-UP_TRI",
+      "phase": "EOD",
+      "phase_timestamp": "2026-12-01T10:31:10.109849+00:00",
+      "market_date": "2026-12-01",
+      "symbol": "VINATIORGA",
+      "signal_type": "UP_TRI",
+      "direction": "LONG",
+      "sector": "Chem",
+      "regime": "Bull",
+      "age_days": 0,
+      "signal_date": "2026-11-20",
+      "outcome_date": "2026-12-01",
+      "is_sa_variant": false,
+      "origin": null,
+      "outcome": {
+        "outcome": "DAY6_LOSS",
+        "result": "EXITED",
+        "exit_type": "DAY6_LOSS",
+        "outcome_price": 1159.5,
+        "pnl_pct": -1.17,
+        "r_multiple": -0.05,
+        "mae_pct": 4.41,
+        "mfe_pct": 0.0,
+        "days_to_outcome": 6,
+        "failure_reason": "Breakout without volume — weak setup, no follow-through"
+      },
+      "trade_plan": {
+        "scan_price": 1173.2,
+        "actual_open": null,
+        "entry": 1173.2,
+        "stop": 908.63,
+        "target": 1702.34,
+        "outcome_price": 1159.5,
+        "atr": 41.42,
+        "score": 5
+      },
+      "evidence": {},
+      "audit": {
+        "composed_by_version": "bridge_v1.0.0",
+        "compose_phase_timestamp": "2026-12-01T10:31:10.109857+00:00"
+      }
+    }
+  ],
   "open_positions": [
     {
       "id": "2026-11-23-KPITTECH-UP_TRI",
@@ -137,7 +313,7 @@
       "outcome_price": null,
       "tracking_start": "2026-11-26",
       "tracking_end": "2026-12-03",
-      "mfe_pct": 5.25,
+      "mfe_pct": 5.84,
       "mae_pct": 0.06,
       "days_to_outcome": null,
       "exit_price": null,
@@ -415,33 +591,6 @@
         "sector": "Bank",
         "regime": "Bear",
         "date": "2026-10-29"
-      },
-      {
-        "id": "contra_2026-11-20-LUPIN-DOWN_TRI",
-        "kill_rule_id": "kill_002",
-        "origin_signal_type": "DOWN_TRI",
-        "symbol": "LUPIN.NS",
-        "sector": "Pharma",
-        "regime": "Bull",
-        "date": "2026-11-20"
-      },
-      {
-        "id": "contra_2026-11-20-CUMMINSIND-DOWN_TRI",
-        "kill_rule_id": "kill_002",
-        "origin_signal_type": "DOWN_TRI",
-        "symbol": "CUMMINSIND.NS",
-        "sector": "CapGoods",
-        "regime": "Bull",
-        "date": "2026-11-20"
-      },
-      {
-        "id": "contra_2026-11-20-ZYDUSLIFE-DOWN_TRI",
-        "kill_rule_id": "kill_002",
-        "origin_signal_type": "DOWN_TRI",
-        "symbol": "ZYDUSLIFE.NS",
-        "sector": "Pharma",
-        "regime": "Bull",
-        "date": "2026-11-20"
       },
       {
         "id": "contra_2026-11-23-OFSS-DOWN_TRI",
@@ -1171,6 +1320,15 @@
     {
       "type": "upstream_warn",
       "severity": "warning",
+      "message": "Upstream module open_validate reports warn",
+      "evidence": {
+        "module": "open_validate",
+        "status": "warn"
+      }
+    },
+    {
+      "type": "upstream_warn",
+      "severity": "warning",
       "message": "Upstream module eod_update reports warn",
       "evidence": {
         "module": "eod_update",
@@ -1180,28 +1338,27 @@
   ],
   "self_queries": [],
   "upstream_health": {
-    "morning_scan": "ok_yesterday",
-    "open_validate": "ok_yesterday",
+    "morning_scan": "ok",
+    "open_validate": "warn",
     "eod_update": "warn",
-    "outcome_eval": "ok_yesterday",
-    "pattern_miner": "ok_yesterday",
-    "rule_proposer": "ok_yesterday",
-    "contra_tracker": "ok_yesterday"
+    "outcome_eval": "ok",
+    "pattern_miner": "ok",
+    "rule_proposer": "ok",
+    "contra_tracker": "ok"
   },
   "audit": {
     "bridge_version": "1.0.0",
-    "compose_started_at": "2026-12-01T04:10:59.935429+00:00",
-    "compose_completed_at": "2026-12-01T04:10:59.935432+00:00",
-    "compose_duration_ms": 30,
-    "signal_count_input": 0,
-    "signal_count_output": 0,
+    "compose_started_at": "2026-12-01T10:31:10.121210+00:00",
+    "compose_completed_at": "2026-12-01T10:31:10.121213+00:00",
+    "compose_duration_ms": 27,
+    "signal_count_input": 2,
+    "signal_count_output": 2,
     "queries_total_distinct": 0,
     "queries_failed": [],
     "files_read": [
       "colab_insights",
       "contra_shadow",
       "mini_scanner_rules",
-      "open_prices",
       "patterns",
       "proposed_rules",
       "signal_history"
@@ -1209,8 +1366,5 @@
     "warnings": [
       "DEGRADED load_truth_files:colab_insights.json: FileNotFoundError: output/colab_insights.json"
     ]
-  },
-  "should_send_telegram": false,
-  "bucket_changes": 0,
-  "gap_breaches": 0
+  }
 }
