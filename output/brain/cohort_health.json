@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-11-30",
+  "as_of_date": "2026-12-01",
   "_metadata": {
     "n_min_for_inclusion": 3,
     "wilson_confidence": 0.95,
@@ -11,7 +11,7 @@
     "source_files": [
       "signal_history.json"
     ],
-    "cohort_aggregate_r_multiple_mean": -0.01,
+    "cohort_aggregate_r_multiple_mean": -0.02,
     "warnings": [
       {
         "level": "warn",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "total_resolved": 487,
+  "total_resolved": 475,
   "baselines": {
     "BULL_PROXY": {
       "n": 54,
@@ -33,9 +33,9 @@
       "avg_pnl_pct": 0.14
     },
     "UP_TRI": {
-      "n": 416,
-      "wr": 0.4183,
-      "avg_pnl_pct": 0.12
+      "n": 404,
+      "wr": 0.4158,
+      "avg_pnl_pct": 0.08
     },
     "UP_TRI_SA": {
       "n": 17,
@@ -77,7 +77,7 @@
       "wr": 0.449,
       "wr_wilson_lower": 0.3709,
       "avg_pnl_pct": -0.18,
-      "edge_vs_baseline_pp": 3.1,
+      "edge_vs_baseline_pp": 3.3,
       "r_multiple": -0.04,
       "r_multiple_count": 147,
       "tier": "Candidate"
@@ -127,16 +127,16 @@
         "signal_type": "UP_TRI",
         "regime": "Bull"
       },
-      "n": 163,
-      "wins": 72,
-      "losses": 72,
+      "n": 165,
+      "wins": 73,
+      "losses": 73,
       "flat": 19,
-      "wr": 0.4417,
-      "wr_wilson_lower": 0.3677,
-      "avg_pnl_pct": 0.59,
-      "edge_vs_baseline_pp": 2.3,
+      "wr": 0.4424,
+      "wr_wilson_lower": 0.3688,
+      "avg_pnl_pct": 0.58,
+      "edge_vs_baseline_pp": 2.7,
       "r_multiple": 0.04,
-      "r_multiple_count": 163,
+      "r_multiple_count": 165,
       "tier": "Candidate"
     },
     {
@@ -165,16 +165,16 @@
         "signal_type": "UP_TRI",
         "regime": "Choppy"
       },
-      "n": 106,
-      "wins": 36,
-      "losses": 54,
-      "flat": 16,
-      "wr": 0.3396,
-      "wr_wilson_lower": 0.2565,
-      "avg_pnl_pct": -0.19,
-      "edge_vs_baseline_pp": -7.9,
-      "r_multiple": -0.04,
-      "r_multiple_count": 106,
+      "n": 92,
+      "wins": 29,
+      "losses": 51,
+      "flat": 12,
+      "wr": 0.3152,
+      "wr_wilson_lower": 0.2293,
+      "avg_pnl_pct": -0.41,
+      "edge_vs_baseline_pp": -10.1,
+      "r_multiple": -0.08,
+      "r_multiple_count": 92,
       "tier": "Candidate"
     },
     {
@@ -229,7 +229,7 @@
       "wr": 0.3871,
       "wr_wilson_lower": 0.2373,
       "avg_pnl_pct": -0.07,
-      "edge_vs_baseline_pp": -3.1,
+      "edge_vs_baseline_pp": -2.9,
       "r_multiple": -0.19,
       "r_multiple_count": 31,
       "tier": "Candidate"
@@ -279,16 +279,16 @@
         "signal_type": "UP_TRI",
         "sector": "Bank"
       },
-      "n": 89,
-      "wins": 51,
-      "losses": 32,
+      "n": 86,
+      "wins": 49,
+      "losses": 31,
       "flat": 6,
-      "wr": 0.573,
-      "wr_wilson_lower": 0.4693,
-      "avg_pnl_pct": 1.14,
-      "edge_vs_baseline_pp": 15.5,
-      "r_multiple": 0.18,
-      "r_multiple_count": 89,
+      "wr": 0.5698,
+      "wr_wilson_lower": 0.4644,
+      "avg_pnl_pct": 1.1,
+      "edge_vs_baseline_pp": 15.4,
+      "r_multiple": 0.17,
+      "r_multiple_count": 86,
       "tier": "Candidate"
     },
     {
@@ -317,16 +317,16 @@
         "signal_type": "UP_TRI",
         "sector": "CapGoods"
       },
-      "n": 17,
+      "n": 16,
       "wins": 7,
-      "losses": 10,
+      "losses": 9,
       "flat": 0,
-      "wr": 0.4118,
-      "wr_wilson_lower": 0.2161,
-      "avg_pnl_pct": -1.0,
-      "edge_vs_baseline_pp": -0.7,
+      "wr": 0.4375,
+      "wr_wilson_lower": 0.231,
+      "avg_pnl_pct": -0.91,
+      "edge_vs_baseline_pp": 2.2,
       "r_multiple": -0.25,
-      "r_multiple_count": 17,
+      "r_multiple_count": 16,
       "tier": "Candidate"
     },
     {
@@ -355,16 +355,16 @@
         "signal_type": "UP_TRI",
         "sector": "Chem"
       },
-      "n": 29,
+      "n": 30,
       "wins": 9,
-      "losses": 16,
+      "losses": 17,
       "flat": 4,
-      "wr": 0.3103,
-      "wr_wilson_lower": 0.1728,
-      "avg_pnl_pct": -0.23,
-      "edge_vs_baseline_pp": -10.8,
+      "wr": 0.3,
+      "wr_wilson_lower": 0.1666,
+      "avg_pnl_pct": -0.26,
+      "edge_vs_baseline_pp": -11.6,
       "r_multiple": -0.02,
-      "r_multiple_count": 29,
+      "r_multiple_count": 30,
       "tier": "Candidate"
     },
     {
@@ -381,7 +381,7 @@
       "wr": 0.25,
       "wr_wilson_lower": 0.0456,
       "avg_pnl_pct": 0.29,
-      "edge_vs_baseline_pp": -16.8,
+      "edge_vs_baseline_pp": -16.6,
       "r_multiple": 0.03,
       "r_multiple_count": 4,
       "tier": "Candidate"
@@ -412,16 +412,16 @@
         "signal_type": "UP_TRI",
         "sector": "Energy"
       },
-      "n": 44,
-      "wins": 14,
-      "losses": 20,
-      "flat": 10,
-      "wr": 0.3182,
-      "wr_wilson_lower": 0.2,
-      "avg_pnl_pct": -0.17,
-      "edge_vs_baseline_pp": -10.0,
+      "n": 39,
+      "wins": 12,
+      "losses": 19,
+      "flat": 8,
+      "wr": 0.3077,
+      "wr_wilson_lower": 0.1857,
+      "avg_pnl_pct": -0.21,
+      "edge_vs_baseline_pp": -10.8,
       "r_multiple": 0.03,
-      "r_multiple_count": 44,
+      "r_multiple_count": 39,
       "tier": "Candidate"
     },
     {
@@ -457,7 +457,7 @@
       "wr": 0.4474,
       "wr_wilson_lower": 0.3015,
       "avg_pnl_pct": -0.08,
-      "edge_vs_baseline_pp": 2.9,
+      "edge_vs_baseline_pp": 3.2,
       "r_multiple": -0.05,
       "r_multiple_count": 38,
       "tier": "Candidate"
@@ -495,7 +495,7 @@
       "wr": 0.3636,
       "wr_wilson_lower": 0.1517,
       "avg_pnl_pct": -0.1,
-      "edge_vs_baseline_pp": -5.5,
+      "edge_vs_baseline_pp": -5.2,
       "r_multiple": -0.02,
       "r_multiple_count": 11,
       "tier": "Candidate"
@@ -526,16 +526,16 @@
         "signal_type": "UP_TRI",
         "sector": "IT"
       },
-      "n": 16,
+      "n": 15,
       "wins": 9,
       "losses": 6,
-      "flat": 1,
-      "wr": 0.5625,
-      "wr_wilson_lower": 0.3318,
-      "avg_pnl_pct": 0.57,
-      "edge_vs_baseline_pp": 14.4,
+      "flat": 0,
+      "wr": 0.6,
+      "wr_wilson_lower": 0.3575,
+      "avg_pnl_pct": 0.59,
+      "edge_vs_baseline_pp": 18.4,
       "r_multiple": -0.01,
-      "r_multiple_count": 16,
+      "r_multiple_count": 15,
       "tier": "Candidate"
     },
     {
@@ -571,7 +571,7 @@
       "wr": 0.4815,
       "wr_wilson_lower": 0.3074,
       "avg_pnl_pct": 0.28,
-      "edge_vs_baseline_pp": 6.3,
+      "edge_vs_baseline_pp": 6.6,
       "r_multiple": 0.02,
       "r_multiple_count": 27,
       "tier": "Candidate"
@@ -628,7 +628,7 @@
       "wr": 0.3125,
       "wr_wilson_lower": 0.1795,
       "avg_pnl_pct": -0.56,
-      "edge_vs_baseline_pp": -10.6,
+      "edge_vs_baseline_pp": -10.3,
       "r_multiple": -0.03,
       "r_multiple_count": 32,
       "tier": "Candidate"
@@ -640,16 +640,16 @@
         "signal_type": "UP_TRI",
         "sector": "Other"
       },
-      "n": 36,
-      "wins": 12,
+      "n": 33,
+      "wins": 10,
       "losses": 18,
-      "flat": 6,
-      "wr": 0.3333,
-      "wr_wilson_lower": 0.2021,
-      "avg_pnl_pct": -0.17,
-      "edge_vs_baseline_pp": -8.5,
-      "r_multiple": -0.05,
-      "r_multiple_count": 36,
+      "flat": 5,
+      "wr": 0.303,
+      "wr_wilson_lower": 0.1738,
+      "avg_pnl_pct": -0.56,
+      "edge_vs_baseline_pp": -11.3,
+      "r_multiple": -0.12,
+      "r_multiple_count": 33,
       "tier": "Candidate"
     },
     {
@@ -685,7 +685,7 @@
       "wr": 0.3571,
       "wr_wilson_lower": 0.2299,
       "avg_pnl_pct": -0.18,
-      "edge_vs_baseline_pp": -6.1,
+      "edge_vs_baseline_pp": -5.9,
       "r_multiple": -0.14,
       "r_multiple_count": 42,
       "tier": "Candidate"
@@ -694,5 +694,5 @@
   "_ext": {},
   "schema_version": 1,
   "view_name": "cohort_health",
-  "generated_at": "2026-11-30T22:01:15.979660+05:30"
+  "generated_at": "2026-12-01T22:01:14.314924+05:30"
 }
