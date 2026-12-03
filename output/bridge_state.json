@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "phase": "PRE_MARKET",
+  "phase": "POST_OPEN",
   "phase_status": "DEGRADED",
-  "phase_timestamp": "2026-12-03T03:25:55.540422+00:00",
+  "phase_timestamp": "2026-12-03T04:11:10.832950+00:00",
   "market_date": "2026-12-03",
   "banner": {
     "state": "DEGRADED",
     "color": "orange",
-    "message": "PROVISIONAL — partial data",
-    "subtext": "1 signals composed; 1 warnings logged"
+    "message": "LIVE — partial data",
+    "subtext": "1 validated, no reclassifications"
   },
   "summary": {
     "total_signals_today": 1,
@@ -22,10 +22,10 @@
   },
   "signals": [
     {
-      "sdr_id": "sdr_2026-12-03_PRE_MARKET_LAURUSLABS_UP_TRI",
+      "sdr_id": "sdr_2026-12-03_POST_OPEN_LAURUSLABS_UP_TRI",
       "signal_id": "2026-12-03-LAURUSLABS-UP_TRI",
-      "phase": "PRE_MARKET",
-      "phase_timestamp": "2026-12-03T03:25:55.533880+00:00",
+      "phase": "POST_OPEN",
+      "phase_timestamp": "2026-12-03T04:11:10.826392+00:00",
       "market_date": "2026-12-03",
       "symbol": "LAURUSLABS",
       "signal_type": "UP_TRI",
@@ -60,9 +60,9 @@
         "direction": "adverse",
         "absolute_threshold_price": 2622.83,
         "instruction": "Place at 09:15 open. If actual open gaps > 2.0% above scan_price (above ₹2622.83), reconsider entry — gap likely consumed expected upside.",
-        "evaluated_at_l2": false,
-        "gap_outcome": null,
-        "gap_outcome_message": null
+        "evaluated_at_l2": true,
+        "gap_outcome": "NOT_VALIDATED",
+        "gap_outcome_message": "Signal not in today's open validation batch (SA-derived or stale)."
       },
       "evidence": {
         "patterns_supporting": [
@@ -2340,7 +2340,7 @@
       },
       "audit": {
         "composed_by_version": "bridge_v1.0.0",
-        "compose_phase_timestamp": "2026-12-03T03:25:55.533873+00:00",
+        "compose_phase_timestamp": "2026-12-03T04:11:10.826384+00:00",
         "queries_executed": [
           "q_pattern_match",
           "q_boost_match",
@@ -2354,7 +2354,11 @@
           "q_cluster_check",
           "q_gap_evaluation"
         ],
-        "queries_failed": []
+        "queries_failed": [],
+        "l1_signal_id_lookup": {
+          "found": true,
+          "l1_bucket": "SKIP"
+        }
       },
       "is_sa_variant": false,
       "origin": null,
@@ -3357,9 +3361,9 @@
   },
   "audit": {
     "bridge_version": "1.0.0",
-    "compose_started_at": "2026-12-03T03:25:55.541240+00:00",
-    "compose_completed_at": "2026-12-03T03:25:55.541244+00:00",
-    "compose_duration_ms": 43,
+    "compose_started_at": "2026-12-03T04:11:10.833822+00:00",
+    "compose_completed_at": "2026-12-03T04:11:10.833825+00:00",
+    "compose_duration_ms": 39,
     "signal_count_input": 1,
     "signal_count_output": 1,
     "queries_total_distinct": 0,
@@ -3368,6 +3372,7 @@
       "colab_insights",
       "contra_shadow",
       "mini_scanner_rules",
+      "open_prices",
       "patterns",
       "proposed_rules",
       "signal_history"
@@ -3375,5 +3380,8 @@
     "warnings": [
       "DEGRADED load_truth_files:colab_insights.json: FileNotFoundError: output/colab_insights.json"
     ]
-  }
+  },
+  "should_send_telegram": false,
+  "bucket_changes": 0,
+  "gap_breaches": 0
 }
