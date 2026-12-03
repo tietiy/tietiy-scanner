@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T10:05:54.811061Z",
+  "generated_at": "2026-12-03T10:05:56.040363Z",
   "source_patterns_file": "/home/runner/work/tietiy-scanner/tietiy-scanner/output/patterns.json",
-  "source_patterns_count": 356,
+  "source_patterns_count": 351,
   "active_kill_rules_count": 2,
   "total_proposals": 198,
   "pending_count": 159,
@@ -27,10 +27,10 @@
         "avg_pnl": -0.9,
         "avg_mae": 2.98,
         "avg_mfe": 2.57,
-        "edge_pp": -20.4,
+        "edge_pp": -20.6,
         "tier": "validated",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-09-01T10:06:09.926953Z",
@@ -38,7 +38,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809694Z",
+      "last_updated": "2026-12-03T10:05:56.038686Z",
       "insight": "UP_TRI + Energy sector + age=0 underperforms UP_TRI baseline by 18.1pp (20.6% WR in 34 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -54,10 +54,10 @@
         "avg_pnl": -0.86,
         "avg_mae": 2.92,
         "avg_mfe": 2.53,
-        "edge_pp": -19.2,
+        "edge_pp": -19.4,
         "tier": "validated",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-09-01T10:06:09.927258Z",
@@ -65,7 +65,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809710Z",
+      "last_updated": "2026-12-03T10:05:56.038703Z",
       "insight": "Energy sector + age=0 underperforms UP_TRI baseline by 10.8pp (27.9% WR in 43 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -81,10 +81,10 @@
         "avg_pnl": -0.86,
         "avg_mae": 2.92,
         "avg_mfe": 2.53,
-        "edge_pp": -19.2,
+        "edge_pp": -19.4,
         "tier": "validated",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-09-01T10:06:09.927340Z",
@@ -92,7 +92,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809715Z",
+      "last_updated": "2026-12-03T10:05:56.038709Z",
       "insight": "Energy sector + age=0 + Grade B underperforms UP_TRI baseline by 10.8pp (27.9% WR in 43 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -108,10 +108,10 @@
         "avg_pnl": -0.91,
         "avg_mae": 4.23,
         "avg_mfe": 2.92,
-        "edge_pp": -16.0,
+        "edge_pp": -16.2,
         "tier": "validated",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-05T10:06:10.381573Z",
@@ -119,7 +119,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809719Z",
+      "last_updated": "2026-12-03T10:05:56.038714Z",
       "insight": "Metal sector + age=0 underperforms UP_TRI baseline by 11.6pp (25.8% WR in 31 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -135,10 +135,10 @@
         "avg_pnl": -1.85,
         "avg_mae": 3.39,
         "avg_mfe": 2.32,
-        "edge_pp": -31.8,
+        "edge_pp": -32.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.843246Z",
@@ -146,7 +146,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809721Z",
+      "last_updated": "2026-12-03T10:05:56.038718Z",
       "insight": "Bull regime + Pharma sector + age=1 underperforms UP_TRI baseline by 29.1pp (10.0% WR in 10 trades)"
     },
     {
@@ -161,10 +161,10 @@
         "avg_pnl": -1.25,
         "avg_mae": 2.58,
         "avg_mfe": 2.1,
-        "edge_pp": -28.5,
+        "edge_pp": -28.7,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-07-16T10:06:24.350757Z",
@@ -172,7 +172,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809724Z",
+      "last_updated": "2026-12-03T10:05:56.038721Z",
       "insight": "UP_TRI + Bull regime + Energy sector underperforms UP_TRI baseline by 40.3pp (10.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -188,10 +188,10 @@
         "avg_pnl": -2.22,
         "avg_mae": 4.8,
         "avg_mfe": 1.99,
-        "edge_pp": -27.5,
+        "edge_pp": -27.7,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.843385Z",
@@ -199,7 +199,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809728Z",
+      "last_updated": "2026-12-03T10:05:56.038725Z",
       "insight": "UP_TRI + Bull regime + Metal sector underperforms UP_TRI baseline by 21.5pp (17.6% WR in 17 trades)"
     },
     {
@@ -214,10 +214,10 @@
         "avg_pnl": -1.58,
         "avg_mae": 3.91,
         "avg_mfe": 1.85,
-        "edge_pp": -25.1,
+        "edge_pp": -25.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-07T10:06:11.999043Z",
@@ -225,7 +225,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809731Z",
+      "last_updated": "2026-12-03T10:05:56.038730Z",
       "insight": "UP_TRI + Metal sector + Grade A underperforms UP_TRI baseline by 11.7pp (25.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -241,10 +241,10 @@
         "avg_pnl": -2.11,
         "avg_mae": 5.11,
         "avg_mfe": 2.23,
-        "edge_pp": -23.6,
+        "edge_pp": -23.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-08-28T10:06:27.381080Z",
@@ -252,7 +252,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809734Z",
+      "last_updated": "2026-12-03T10:05:56.038734Z",
       "insight": "Bull regime + Metal sector + age=0 underperforms UP_TRI baseline by 11.3pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -268,10 +268,10 @@
         "avg_pnl": -1.6,
         "avg_mae": 3.0,
         "avg_mfe": 1.78,
-        "edge_pp": -23.6,
+        "edge_pp": -23.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-07-23T10:06:04.583660Z",
@@ -279,7 +279,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809737Z",
+      "last_updated": "2026-12-03T10:05:56.038738Z",
       "insight": "Bull regime + Energy sector + age=0 underperforms UP_TRI baseline by 30.2pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -295,10 +295,10 @@
         "avg_pnl": -2.07,
         "avg_mae": 4.59,
         "avg_mfe": 2.37,
-        "edge_pp": -23.0,
+        "edge_pp": -23.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-08-28T10:06:27.381001Z",
@@ -306,7 +306,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809740Z",
+      "last_updated": "2026-12-03T10:05:56.038741Z",
       "insight": "Bull regime + Metal sector underperforms UP_TRI baseline by 11.3pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -322,10 +322,10 @@
         "avg_pnl": -1.13,
         "avg_mae": 2.52,
         "avg_mfe": 2.17,
-        "edge_pp": -23.0,
+        "edge_pp": -23.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-07-16T10:06:24.350688Z",
@@ -333,7 +333,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809743Z",
+      "last_updated": "2026-12-03T10:05:56.038744Z",
       "insight": "Bull regime + Energy sector underperforms UP_TRI baseline by 40.3pp (10.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -349,10 +349,10 @@
         "avg_pnl": -1.18,
         "avg_mae": 3.4,
         "avg_mfe": 2.1,
-        "edge_pp": -23.0,
+        "edge_pp": -23.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-05T10:06:10.381686Z",
@@ -360,7 +360,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809746Z",
+      "last_updated": "2026-12-03T10:05:56.038748Z",
       "insight": "Metal sector + Grade A underperforms UP_TRI baseline by 10.7pp (26.7% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -376,10 +376,10 @@
         "avg_pnl": -1.95,
         "avg_mae": 4.57,
         "avg_mfe": 2.2,
-        "edge_pp": -23.0,
+        "edge_pp": -23.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-06-18T10:06:18.476867Z",
@@ -387,7 +387,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809749Z",
+      "last_updated": "2026-12-03T10:05:56.038752Z",
       "insight": "UP_TRI + Choppy regime + age=1 underperforms UP_TRI baseline by 20.0pp (30.8% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -403,10 +403,10 @@
         "avg_pnl": -1.13,
         "avg_mae": 2.52,
         "avg_mfe": 2.17,
-        "edge_pp": -23.0,
+        "edge_pp": -23.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-07-16T10:06:24.350824Z",
@@ -414,7 +414,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809752Z",
+      "last_updated": "2026-12-03T10:05:56.038755Z",
       "insight": "Bull regime + Energy sector + Grade B underperforms UP_TRI baseline by 40.3pp (10.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -430,10 +430,10 @@
         "avg_pnl": -1.55,
         "avg_mae": 3.4,
         "avg_mfe": 2.19,
-        "edge_pp": -21.8,
+        "edge_pp": -22.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.843533Z",
@@ -441,7 +441,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809755Z",
+      "last_updated": "2026-12-03T10:05:56.038760Z",
       "insight": "UP_TRI + Pharma sector + age=1 underperforms UP_TRI baseline by 19.1pp (20.0% WR in 15 trades)"
     },
     {
@@ -456,10 +456,10 @@
         "avg_pnl": -2.18,
         "avg_mae": 4.89,
         "avg_mfe": 2.83,
-        "edge_pp": -21.8,
+        "edge_pp": -22.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.843827Z",
@@ -467,7 +467,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809759Z",
+      "last_updated": "2026-12-03T10:05:56.038764Z",
       "insight": "Bull regime + Metal sector + Grade B underperforms UP_TRI baseline by 19.1pp (20.0% WR in 10 trades)"
     },
     {
@@ -482,10 +482,10 @@
         "avg_pnl": -2.3,
         "avg_mae": 4.95,
         "avg_mfe": 2.05,
-        "edge_pp": -18.7,
+        "edge_pp": -18.9,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-27T10:06:18.341236Z",
@@ -493,7 +493,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809764Z",
+      "last_updated": "2026-12-03T10:05:56.038771Z",
       "insight": "Bear regime + Other sector underperforms UP_TRI baseline by 14.9pp (20.0% WR in 10 trades)"
     },
     {
@@ -508,10 +508,10 @@
         "avg_pnl": -2.3,
         "avg_mae": 4.95,
         "avg_mfe": 2.05,
-        "edge_pp": -18.7,
+        "edge_pp": -18.9,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-27T10:06:18.341289Z",
@@ -519,7 +519,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809767Z",
+      "last_updated": "2026-12-03T10:05:56.038775Z",
       "insight": "UP_TRI + Bear regime + Other sector underperforms UP_TRI baseline by 14.9pp (20.0% WR in 10 trades)"
     },
     {
@@ -534,10 +534,10 @@
         "avg_pnl": -0.84,
         "avg_mae": 3.38,
         "avg_mfe": 2.38,
-        "edge_pp": -18.7,
+        "edge_pp": -18.9,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-07T10:06:11.998948Z",
@@ -545,7 +545,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809771Z",
+      "last_updated": "2026-12-03T10:05:56.038780Z",
       "insight": "Metal sector + age=0 + Grade A underperforms UP_TRI baseline by 11.7pp (25.0% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -561,10 +561,10 @@
         "avg_pnl": -2.12,
         "avg_mae": 6.05,
         "avg_mfe": 3.26,
-        "edge_pp": -16.8,
+        "edge_pp": -17.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-27T10:06:18.341337Z",
@@ -572,7 +572,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809776Z",
+      "last_updated": "2026-12-03T10:05:56.038785Z",
       "insight": "UP_TRI + Bear regime + Chem sector underperforms UP_TRI baseline by 14.9pp (20.0% WR in 10 trades)"
     },
     {
@@ -587,10 +587,10 @@
         "avg_pnl": 0.72,
         "avg_mae": 2.49,
         "avg_mfe": 3.48,
-        "edge_pp": -16.8,
+        "edge_pp": -17.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.843698Z",
@@ -598,7 +598,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809779Z",
+      "last_updated": "2026-12-03T10:05:56.038790Z",
       "insight": "Bull regime + Other sector + age=0 underperforms UP_TRI baseline by 19.1pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -614,10 +614,10 @@
         "avg_pnl": -1.49,
         "avg_mae": 4.35,
         "avg_mfe": 2.24,
-        "edge_pp": -16.8,
+        "edge_pp": -17.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-28T10:06:13.970137Z",
@@ -625,7 +625,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809783Z",
+      "last_updated": "2026-12-03T10:05:56.038794Z",
       "insight": "Bear regime + FMCG sector + age=0 underperforms UP_TRI baseline by 15.2pp (20.0% WR in 10 trades)"
     },
     {
@@ -640,10 +640,10 @@
         "avg_pnl": -3.18,
         "avg_mae": 6.91,
         "avg_mfe": 2.2,
-        "edge_pp": -16.8,
+        "edge_pp": -17.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-28T10:06:13.969894Z",
@@ -651,7 +651,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809786Z",
+      "last_updated": "2026-12-03T10:05:56.038799Z",
       "insight": "Bear regime + Chem sector + age=0 underperforms UP_TRI baseline by 25.2pp (10.0% WR in 10 trades)"
     },
     {
@@ -666,10 +666,10 @@
         "avg_pnl": -2.49,
         "avg_mae": 5.28,
         "avg_mfe": 1.97,
-        "edge_pp": -16.8,
+        "edge_pp": -17.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-03T10:06:03.553861Z",
@@ -677,7 +677,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809790Z",
+      "last_updated": "2026-12-03T10:05:56.038803Z",
       "insight": "Bear regime + Other sector + Grade B underperforms UP_TRI baseline by 10.3pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -693,10 +693,10 @@
         "avg_pnl": 0.47,
         "avg_mae": 2.51,
         "avg_mfe": 3.55,
-        "edge_pp": -15.1,
+        "edge_pp": -15.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-05-28T10:06:04.153058Z",
@@ -704,7 +704,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809794Z",
+      "last_updated": "2026-12-03T10:05:56.038810Z",
       "insight": "Choppy regime + Metal sector underperforms UP_TRI baseline by 21.9pp (35.7% WR in 14 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -720,10 +720,10 @@
         "avg_pnl": -2.03,
         "avg_mae": 5.97,
         "avg_mfe": 3.14,
-        "edge_pp": -15.1,
+        "edge_pp": -15.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-23T10:06:07.495613Z",
@@ -731,7 +731,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809797Z",
+      "last_updated": "2026-12-03T10:05:56.038814Z",
       "insight": "Bear regime + Chem sector underperforms UP_TRI baseline by 18.2pp (18.2% WR in 11 trades)"
     },
     {
@@ -746,10 +746,10 @@
         "avg_pnl": -0.23,
         "avg_mae": 3.12,
         "avg_mfe": 2.92,
-        "edge_pp": -15.1,
+        "edge_pp": -15.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-04-27T10:05:51.760729Z",
@@ -757,7 +757,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809806Z",
+      "last_updated": "2026-12-03T10:05:56.038819Z",
       "insight": "Choppy regime + Bank sector + age=0 underperforms UP_TRI baseline by 29.9pp (46.2% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -773,10 +773,10 @@
         "avg_pnl": -2.03,
         "avg_mae": 5.97,
         "avg_mfe": 3.14,
-        "edge_pp": -15.1,
+        "edge_pp": -15.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-23T10:06:07.495710Z",
@@ -784,7 +784,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809813Z",
+      "last_updated": "2026-12-03T10:05:56.038824Z",
       "insight": "Bear regime + Chem sector + Grade B underperforms UP_TRI baseline by 18.2pp (18.2% WR in 11 trades)"
     },
     {
@@ -799,10 +799,10 @@
         "avg_pnl": -0.53,
         "avg_mae": 3.37,
         "avg_mfe": 2.98,
-        "edge_pp": -14.5,
+        "edge_pp": -14.7,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760669Z",
@@ -810,7 +810,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809818Z",
+      "last_updated": "2026-12-03T10:05:56.038829Z",
       "insight": "UP_TRI + Other sector + age=0 underperforms UP_TRI baseline by 46.1pp (30.0% WR in 10 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "UP_TRI\u00d7Other positive (avg_pnl=+0.64).",
@@ -828,10 +828,10 @@
         "avg_pnl": -0.71,
         "avg_mae": 3.49,
         "avg_mfe": 2.86,
-        "edge_pp": -14.5,
+        "edge_pp": -14.7,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760654Z",
@@ -839,7 +839,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809821Z",
+      "last_updated": "2026-12-03T10:05:56.038834Z",
       "insight": "Other sector + age=0 + Grade B underperforms UP_TRI baseline by 48.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Other bucket near-flat profitable (avg_pnl=+0.12).",
@@ -857,10 +857,10 @@
         "avg_pnl": -0.79,
         "avg_mae": 4.02,
         "avg_mfe": 2.92,
-        "edge_pp": -14.3,
+        "edge_pp": -14.5,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-09-28T10:06:12.871602Z",
@@ -868,7 +868,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809826Z",
+      "last_updated": "2026-12-03T10:05:56.038840Z",
       "insight": "Metal sector underperforms UP_TRI baseline by 10.7pp (27.0% WR in 37 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -884,10 +884,10 @@
         "avg_pnl": -0.98,
         "avg_mae": 3.06,
         "avg_mfe": 2.58,
-        "edge_pp": -14.0,
+        "edge_pp": -14.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.844256Z",
@@ -895,7 +895,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809830Z",
+      "last_updated": "2026-12-03T10:05:56.038845Z",
       "insight": "Pharma sector + age=1 underperforms UP_TRI baseline by 11.3pp (27.8% WR in 18 trades)"
     },
     {
@@ -910,10 +910,10 @@
         "avg_pnl": -0.97,
         "avg_mae": 4.85,
         "avg_mfe": 3.3,
-        "edge_pp": -14.0,
+        "edge_pp": -14.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-09-28T10:06:12.871478Z",
@@ -921,7 +921,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809834Z",
+      "last_updated": "2026-12-03T10:05:56.038851Z",
       "insight": "Metal sector + age=0 + Grade B underperforms UP_TRI baseline by 11.4pp (26.3% WR in 19 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -937,10 +937,10 @@
         "avg_pnl": -0.98,
         "avg_mae": 3.06,
         "avg_mfe": 2.58,
-        "edge_pp": -14.0,
+        "edge_pp": -14.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-17T10:06:14.844403Z",
@@ -948,7 +948,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809838Z",
+      "last_updated": "2026-12-03T10:05:56.038857Z",
       "insight": "Pharma sector + age=1 + Grade B underperforms UP_TRI baseline by 11.3pp (27.8% WR in 18 trades)"
     },
     {
@@ -963,10 +963,10 @@
         "avg_pnl": -0.69,
         "avg_mae": 4.37,
         "avg_mfe": 2.8,
-        "edge_pp": -13.8,
+        "edge_pp": -14.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-07T10:06:11.999177Z",
@@ -974,8 +974,35 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809843Z",
+      "last_updated": "2026-12-03T10:05:56.038864Z",
       "insight": "UP_TRI + Metal sector + age=0 underperforms UP_TRI baseline by 10.8pp (25.9% WR in 27 trades)",
+      "status_note": "pattern_no_longer_surfaced"
+    },
+    {
+      "id": "prop_103",
+      "pattern_id": "signal=UP_TRI_sector=Chem_age=0",
+      "action": "warn",
+      "target_signal": "UP_TRI",
+      "target_sector": "Chem",
+      "evidence": {
+        "wr": 28.6,
+        "n": 21,
+        "avg_pnl": -1.16,
+        "avg_mae": 4.5,
+        "avg_mfe": 2.85,
+        "edge_pp": -13.4,
+        "tier": "preliminary",
+        "baseline_type": "UP_TRI",
+        "baseline_wr": 42.0
+      },
+      "status": "pending",
+      "proposed_date": "2026-07-01T10:06:05.089622Z",
+      "approved_date": null,
+      "approved_by": null,
+      "rejected_date": null,
+      "rejected_reason": null,
+      "last_updated": "2026-12-03T10:05:56.038871Z",
+      "insight": "UP_TRI + Chem sector + age=0 underperforms UP_TRI baseline by 10.4pp (39.1% WR in 23 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
     {
@@ -1001,35 +1028,8 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809848Z",
+      "last_updated": "2026-12-03T10:05:56.038877Z",
       "insight": "BULL_PROXY + Bear regime + age=0 underperforms BULL_PROXY baseline by 10.4pp (20.0% WR in 10 trades)",
-      "status_note": "pattern_no_longer_surfaced"
-    },
-    {
-      "id": "prop_103",
-      "pattern_id": "signal=UP_TRI_sector=Chem_age=0",
-      "action": "warn",
-      "target_signal": "UP_TRI",
-      "target_sector": "Chem",
-      "evidence": {
-        "wr": 28.6,
-        "n": 21,
-        "avg_pnl": -1.16,
-        "avg_mae": 4.5,
-        "avg_mfe": 2.85,
-        "edge_pp": -13.2,
-        "tier": "preliminary",
-        "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
-      },
-      "status": "pending",
-      "proposed_date": "2026-07-01T10:06:05.089622Z",
-      "approved_date": null,
-      "approved_by": null,
-      "rejected_date": null,
-      "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809852Z",
-      "insight": "UP_TRI + Chem sector + age=0 underperforms UP_TRI baseline by 10.4pp (39.1% WR in 23 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
     {
@@ -1044,10 +1044,10 @@
         "avg_pnl": -0.79,
         "avg_mae": 3.61,
         "avg_mfe": 3.09,
-        "edge_pp": -12.8,
+        "edge_pp": -13.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760785Z",
@@ -1055,7 +1055,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809856Z",
+      "last_updated": "2026-12-03T10:05:56.038883Z",
       "insight": "UP_TRI + Other sector + Grade B underperforms UP_TRI baseline by 22.3pp (53.8% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced",
       "rejected_by": "operator_via_cc",
@@ -1073,10 +1073,10 @@
         "avg_pnl": -0.49,
         "avg_mae": 2.84,
         "avg_mfe": 2.9,
-        "edge_pp": -12.4,
+        "edge_pp": -12.6,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-23T10:06:03.253236Z",
@@ -1084,7 +1084,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809862Z",
+      "last_updated": "2026-12-03T10:05:56.038889Z",
       "insight": "Bull regime + Pharma sector underperforms UP_TRI baseline by 10.4pp (29.4% WR in 17 trades)"
     },
     {
@@ -1099,10 +1099,10 @@
         "avg_pnl": -0.49,
         "avg_mae": 2.84,
         "avg_mfe": 2.9,
-        "edge_pp": -12.4,
+        "edge_pp": -12.6,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-23T10:06:03.253360Z",
@@ -1110,7 +1110,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809866Z",
+      "last_updated": "2026-12-03T10:05:56.038895Z",
       "insight": "Bull regime + Pharma sector + Grade B underperforms UP_TRI baseline by 10.4pp (29.4% WR in 17 trades)"
     },
     {
@@ -1136,7 +1136,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809872Z",
+      "last_updated": "2026-12-03T10:05:56.038903Z",
       "insight": "BULL_PROXY + Choppy regime + age=0 underperforms BULL_PROXY baseline by 36.7pp (30.0% WR in 10 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Broad BULL_PROXY kill without regime/age filter.",
@@ -1154,10 +1154,10 @@
         "avg_pnl": -0.17,
         "avg_mae": 3.15,
         "avg_mfe": 2.77,
-        "edge_pp": -11.8,
+        "edge_pp": -12.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-08T10:06:07.564632Z",
@@ -1165,7 +1165,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809879Z",
+      "last_updated": "2026-12-03T10:05:56.038910Z",
       "insight": "Bear regime + Auto sector underperforms UP_TRI baseline by 26.7pp (9.1% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1181,10 +1181,10 @@
         "avg_pnl": -0.17,
         "avg_mae": 3.15,
         "avg_mfe": 2.77,
-        "edge_pp": -11.8,
+        "edge_pp": -12.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-08T10:06:07.564706Z",
@@ -1192,7 +1192,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809884Z",
+      "last_updated": "2026-12-03T10:05:56.038916Z",
       "insight": "Bear regime + Auto sector + Grade B underperforms UP_TRI baseline by 26.7pp (9.1% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1208,10 +1208,10 @@
         "avg_pnl": -0.07,
         "avg_mae": 2.85,
         "avg_mfe": 2.33,
-        "edge_pp": -11.8,
+        "edge_pp": -12.0,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-06T10:05:53.293181Z",
@@ -1219,7 +1219,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809889Z",
+      "last_updated": "2026-12-03T10:05:56.038923Z",
       "insight": "Bull regime + Infra sector + Grade B underperforms UP_TRI baseline by 18.8pp (18.2% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1235,10 +1235,10 @@
         "avg_pnl": -0.65,
         "avg_mae": 3.66,
         "avg_mfe": 3.11,
-        "edge_pp": -11.7,
+        "edge_pp": -11.9,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760556Z",
@@ -1246,10 +1246,39 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809895Z",
+      "last_updated": "2026-12-03T10:05:56.038930Z",
       "insight": "UP_TRI + Choppy regime + Grade B underperforms UP_TRI baseline by 46.1pp (30.0% WR in 30 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Same as prop_011 \u2014 broad UP_TRI kill.",
+      "status_note": "pattern_no_longer_surfaced"
+    },
+    {
+      "id": "prop_026",
+      "pattern_id": "signal=UP_TRI_sector=Other",
+      "action": "kill",
+      "target_signal": "UP_TRI",
+      "target_sector": "Other",
+      "evidence": {
+        "wr": 30.3,
+        "n": 33,
+        "avg_pnl": -0.56,
+        "avg_mae": 3.42,
+        "avg_mfe": 3.2,
+        "edge_pp": -11.7,
+        "tier": "preliminary",
+        "baseline_type": "UP_TRI",
+        "baseline_wr": 42.0
+      },
+      "status": "rejected",
+      "proposed_date": "2026-04-27T10:05:51.760763Z",
+      "approved_date": null,
+      "approved_by": null,
+      "rejected_date": "2026-05-13",
+      "rejected_reason": null,
+      "last_updated": "2026-12-03T10:05:56.038940Z",
+      "insight": "UP_TRI + Other sector underperforms UP_TRI baseline by 26.1pp (50.0% WR in 14 trades)",
+      "rejected_by": "operator_via_cc",
+      "rejection_reason": "UP_TRI\u00d7Other strongly positive (avg_pnl=+1.63).",
       "status_note": "pattern_no_longer_surfaced"
     },
     {
@@ -1275,39 +1304,10 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809900Z",
+      "last_updated": "2026-12-03T10:05:56.038947Z",
       "insight": "BULL_PROXY + age=0 + Grade B underperforms BULL_PROXY baseline by 21.2pp (45.5% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate of prop_005.",
-      "status_note": "pattern_no_longer_surfaced"
-    },
-    {
-      "id": "prop_026",
-      "pattern_id": "signal=UP_TRI_sector=Other",
-      "action": "kill",
-      "target_signal": "UP_TRI",
-      "target_sector": "Other",
-      "evidence": {
-        "wr": 30.3,
-        "n": 33,
-        "avg_pnl": -0.56,
-        "avg_mae": 3.42,
-        "avg_mfe": 3.2,
-        "edge_pp": -11.5,
-        "tier": "preliminary",
-        "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
-      },
-      "status": "rejected",
-      "proposed_date": "2026-04-27T10:05:51.760763Z",
-      "approved_date": null,
-      "approved_by": null,
-      "rejected_date": "2026-05-13",
-      "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809905Z",
-      "insight": "UP_TRI + Other sector underperforms UP_TRI baseline by 26.1pp (50.0% WR in 14 trades)",
-      "rejected_by": "operator_via_cc",
-      "rejection_reason": "UP_TRI\u00d7Other strongly positive (avg_pnl=+1.63).",
       "status_note": "pattern_no_longer_surfaced"
     },
     {
@@ -1322,10 +1322,10 @@
         "avg_pnl": -0.42,
         "avg_mae": 3.34,
         "avg_mfe": 3.04,
-        "edge_pp": -11.4,
+        "edge_pp": -11.6,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-04-27T10:05:51.760638Z",
@@ -1333,7 +1333,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809911Z",
+      "last_updated": "2026-12-03T10:05:56.038954Z",
       "insight": "Other sector + age=0 underperforms UP_TRI baseline by 51.1pp (25.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1360,7 +1360,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809916Z",
+      "last_updated": "2026-12-03T10:05:56.038961Z",
       "insight": "BULL_PROXY + age=0 underperforms BULL_PROXY baseline by 21.2pp (45.5% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Broad BULL_PROXY kill. BULL_PROXY\u00d7Bear WR=87.5% n=16 (validated edge) would be killed.",
@@ -1378,10 +1378,10 @@
         "avg_pnl": 0.76,
         "avg_mae": 2.52,
         "avg_mfe": 4.0,
-        "edge_pp": -11.0,
+        "edge_pp": -11.2,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-05-28T10:06:04.153167Z",
@@ -1389,7 +1389,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809922Z",
+      "last_updated": "2026-12-03T10:05:56.038969Z",
       "insight": "Choppy regime + Metal sector + age=0 underperforms UP_TRI baseline by 21.9pp (35.7% WR in 14 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1405,10 +1405,10 @@
         "avg_pnl": -0.55,
         "avg_mae": 3.62,
         "avg_mfe": 3.08,
-        "edge_pp": -10.6,
+        "edge_pp": -10.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760518Z",
@@ -1416,7 +1416,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809932Z",
+      "last_updated": "2026-12-03T10:05:56.038977Z",
       "insight": "UP_TRI + Choppy regime underperforms UP_TRI baseline by 46.7pp (29.4% WR in 34 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Broad UP_TRI kill. UP_TRI\u00d7Bear WR=94.7% n=96 (THE validated edge) would be killed. No regime filter.",
@@ -1434,10 +1434,10 @@
         "avg_pnl": -0.56,
         "avg_mae": 4.19,
         "avg_mfe": 2.97,
-        "edge_pp": -10.6,
+        "edge_pp": -10.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-10-05T10:06:10.381767Z",
@@ -1445,7 +1445,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809940Z",
+      "last_updated": "2026-12-03T10:05:56.038984Z",
       "insight": "UP_TRI + Metal sector underperforms UP_TRI baseline by 10.5pp (26.9% WR in 26 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1461,10 +1461,10 @@
         "avg_pnl": -0.7,
         "avg_mae": 3.59,
         "avg_mfe": 3.13,
-        "edge_pp": -10.6,
+        "edge_pp": -10.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-27T10:05:51.760745Z",
@@ -1472,7 +1472,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809947Z",
+      "last_updated": "2026-12-03T10:05:56.038992Z",
       "insight": "Other sector + Grade B underperforms UP_TRI baseline by 29.4pp (46.7% WR in 15 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Other sector positive (avg_pnl=+1.01).",
@@ -1490,10 +1490,10 @@
         "avg_pnl": -0.3,
         "avg_mae": 2.78,
         "avg_mfe": 2.99,
-        "edge_pp": -10.6,
+        "edge_pp": -10.8,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-30T10:05:58.820629Z",
@@ -1501,7 +1501,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809952Z",
+      "last_updated": "2026-12-03T10:05:56.038999Z",
       "insight": "UP_TRI + Bull regime + Pharma sector underperforms UP_TRI baseline by 10.4pp (31.2% WR in 16 trades)"
     },
     {
@@ -1516,10 +1516,10 @@
         "avg_pnl": -0.4,
         "avg_mae": 3.23,
         "avg_mfe": 2.74,
-        "edge_pp": -10.4,
+        "edge_pp": -10.6,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-11-30T10:05:58.820758Z",
@@ -1527,7 +1527,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809959Z",
+      "last_updated": "2026-12-03T10:05:56.039008Z",
       "insight": "Auto sector + Grade B underperforms UP_TRI baseline by 10.2pp (31.4% WR in 35 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1543,10 +1543,10 @@
         "avg_pnl": -0.22,
         "avg_mae": 2.58,
         "avg_mfe": 3.05,
-        "edge_pp": -10.2,
+        "edge_pp": -10.4,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-08-28T10:06:27.381160Z",
@@ -1554,7 +1554,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809965Z",
+      "last_updated": "2026-12-03T10:05:56.039017Z",
       "insight": "UP_TRI + Energy sector underperforms UP_TRI baseline by 10.3pp (28.3% WR in 46 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1570,10 +1570,10 @@
         "avg_pnl": -0.22,
         "avg_mae": 2.58,
         "avg_mfe": 3.05,
-        "edge_pp": -10.2,
+        "edge_pp": -10.4,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "pending",
       "proposed_date": "2026-08-28T10:06:27.381233Z",
@@ -1581,7 +1581,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809971Z",
+      "last_updated": "2026-12-03T10:05:56.039025Z",
       "insight": "UP_TRI + Energy sector + Grade B underperforms UP_TRI baseline by 10.3pp (28.3% WR in 46 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1597,10 +1597,10 @@
         "avg_pnl": -0.24,
         "avg_mae": 2.56,
         "avg_mfe": 2.98,
-        "edge_pp": -10.1,
+        "edge_pp": -10.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-24T10:06:35.969703Z",
@@ -1608,7 +1608,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809977Z",
+      "last_updated": "2026-12-03T10:05:56.039033Z",
       "insight": "Energy sector underperforms UP_TRI baseline by 35.2pp (60.0% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced",
       "rejected_by": "operator_via_cc",
@@ -1626,10 +1626,10 @@
         "avg_pnl": -0.24,
         "avg_mae": 2.56,
         "avg_mfe": 2.98,
-        "edge_pp": -10.1,
+        "edge_pp": -10.3,
         "tier": "preliminary",
         "baseline_type": "UP_TRI",
-        "baseline_wr": 41.8
+        "baseline_wr": 42.0
       },
       "status": "rejected",
       "proposed_date": "2026-04-24T10:06:35.969728Z",
@@ -1637,11 +1637,65 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.809982Z",
+      "last_updated": "2026-12-03T10:05:56.039041Z",
       "insight": "Energy sector + Grade B underperforms UP_TRI baseline by 35.2pp (60.0% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate of prop_001."
+    },
+    {
+      "id": "prop_139",
+      "pattern_id": "sector=Chem_age=0",
+      "action": "warn",
+      "target_signal": null,
+      "target_sector": "Chem",
+      "evidence": {
+        "wr": 32.0,
+        "n": 25,
+        "avg_pnl": -1.24,
+        "avg_mae": 4.51,
+        "avg_mfe": 3.05,
+        "edge_pp": -10.0,
+        "tier": "preliminary",
+        "baseline_type": "UP_TRI",
+        "baseline_wr": 42.0
+      },
+      "status": "pending",
+      "proposed_date": "2026-09-29T10:05:59.344459Z",
+      "approved_date": null,
+      "approved_by": null,
+      "rejected_date": null,
+      "rejected_reason": null,
+      "last_updated": "2026-12-03T10:05:56.039048Z",
+      "insight": "Chem sector + age=0 underperforms UP_TRI baseline by 10.1pp (27.6% WR in 29 trades)",
+      "status_note": "pattern_no_longer_surfaced"
+    },
+    {
+      "id": "prop_140",
+      "pattern_id": "sector=Chem_age=0_grade=B",
+      "action": "warn",
+      "target_signal": null,
+      "target_sector": "Chem",
+      "evidence": {
+        "wr": 32.0,
+        "n": 25,
+        "avg_pnl": -1.24,
+        "avg_mae": 4.51,
+        "avg_mfe": 3.05,
+        "edge_pp": -10.0,
+        "tier": "preliminary",
+        "baseline_type": "UP_TRI",
+        "baseline_wr": 42.0
+      },
+      "status": "pending",
+      "proposed_date": "2026-09-29T10:05:59.344557Z",
+      "approved_date": null,
+      "approved_by": null,
+      "rejected_date": null,
+      "rejected_reason": null,
+      "last_updated": "2026-12-03T10:05:56.039057Z",
+      "insight": "Chem sector + age=0 + Grade B underperforms UP_TRI baseline by 10.1pp (27.6% WR in 29 trades)",
+      "status_note": "pattern_no_longer_surfaced"
     },
     {
       "id": "prop_132",
@@ -1666,7 +1720,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810083Z",
+      "last_updated": "2026-12-03T10:05:56.039197Z",
       "insight": "UP_TRI + Chem sector underperforms UP_TRI baseline by 10.4pp (28.1% WR in 32 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1693,62 +1747,8 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810084Z",
+      "last_updated": "2026-12-03T10:05:56.039198Z",
       "insight": "UP_TRI + Chem sector + Grade B underperforms UP_TRI baseline by 10.4pp (28.1% WR in 32 trades)",
-      "status_note": "pattern_no_longer_surfaced"
-    },
-    {
-      "id": "prop_139",
-      "pattern_id": "sector=Chem_age=0",
-      "action": "warn",
-      "target_signal": null,
-      "target_sector": "Chem",
-      "evidence": {
-        "wr": 30.8,
-        "n": 26,
-        "avg_pnl": -1.22,
-        "avg_mae": 4.47,
-        "avg_mfe": 3.07,
-        "edge_pp": -10.5,
-        "tier": "preliminary",
-        "baseline_type": "UP_TRI",
-        "baseline_wr": 41.3
-      },
-      "status": "pending",
-      "proposed_date": "2026-09-29T10:05:59.344459Z",
-      "approved_date": null,
-      "approved_by": null,
-      "rejected_date": null,
-      "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810098Z",
-      "insight": "Chem sector + age=0 underperforms UP_TRI baseline by 10.1pp (27.6% WR in 29 trades)",
-      "status_note": "pattern_no_longer_surfaced"
-    },
-    {
-      "id": "prop_140",
-      "pattern_id": "sector=Chem_age=0_grade=B",
-      "action": "warn",
-      "target_signal": null,
-      "target_sector": "Chem",
-      "evidence": {
-        "wr": 30.8,
-        "n": 26,
-        "avg_pnl": -1.22,
-        "avg_mae": 4.47,
-        "avg_mfe": 3.07,
-        "edge_pp": -10.5,
-        "tier": "preliminary",
-        "baseline_type": "UP_TRI",
-        "baseline_wr": 41.3
-      },
-      "status": "pending",
-      "proposed_date": "2026-09-29T10:05:59.344557Z",
-      "approved_date": null,
-      "approved_by": null,
-      "rejected_date": null,
-      "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810099Z",
-      "insight": "Chem sector + age=0 + Grade B underperforms UP_TRI baseline by 10.1pp (27.6% WR in 29 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
     {
@@ -1774,7 +1774,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810100Z",
+      "last_updated": "2026-12-03T10:05:56.039199Z",
       "insight": "UP_TRI + Bull regime + Grade A underperforms UP_TRI baseline by 10.0pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1801,7 +1801,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810101Z",
+      "last_updated": "2026-12-03T10:05:56.039200Z",
       "insight": "Choppy regime + Energy sector + age=0 underperforms UP_TRI baseline by 11.1pp (50.0% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1828,7 +1828,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810101Z",
+      "last_updated": "2026-12-03T10:05:56.039201Z",
       "insight": "Choppy regime + Energy sector underperforms UP_TRI baseline by 11.1pp (50.0% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1855,7 +1855,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810102Z",
+      "last_updated": "2026-12-03T10:05:56.039202Z",
       "insight": "Choppy regime + Energy sector + Grade B underperforms UP_TRI baseline by 11.1pp (50.0% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1882,7 +1882,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810102Z",
+      "last_updated": "2026-12-03T10:05:56.039203Z",
       "insight": "UP_TRI + Choppy regime + Energy sector underperforms UP_TRI baseline by 16.0pp (22.7% WR in 22 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1909,7 +1909,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810103Z",
+      "last_updated": "2026-12-03T10:05:56.039203Z",
       "insight": "Choppy regime + Other sector underperforms UP_TRI baseline by 41.2pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1936,7 +1936,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810103Z",
+      "last_updated": "2026-12-03T10:05:56.039204Z",
       "insight": "Choppy regime + Other sector + Grade B underperforms UP_TRI baseline by 31.1pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1963,7 +1963,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810104Z",
+      "last_updated": "2026-12-03T10:05:56.039205Z",
       "insight": "Other sector + age=1 underperforms UP_TRI baseline by 10.7pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -1990,7 +1990,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810104Z",
+      "last_updated": "2026-12-03T10:05:56.039205Z",
       "insight": "UP_TRI + Other sector + age=1 underperforms UP_TRI baseline by 10.7pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2017,7 +2017,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810105Z",
+      "last_updated": "2026-12-03T10:05:56.039206Z",
       "insight": "Choppy regime + FMCG sector underperforms UP_TRI baseline by 31.1pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2044,7 +2044,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810105Z",
+      "last_updated": "2026-12-03T10:05:56.039207Z",
       "insight": "Choppy regime + FMCG sector + Grade B underperforms UP_TRI baseline by 31.1pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2071,7 +2071,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810106Z",
+      "last_updated": "2026-12-03T10:05:56.039207Z",
       "insight": "Bull regime + Infra sector + age=0 underperforms UP_TRI baseline by 17.3pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2098,7 +2098,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810106Z",
+      "last_updated": "2026-12-03T10:05:56.039208Z",
       "insight": "Choppy regime + Metal sector + Grade B underperforms UP_TRI baseline by 19.6pp (36.4% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2125,7 +2125,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810107Z",
+      "last_updated": "2026-12-03T10:05:56.039209Z",
       "insight": "Bull regime + Infra sector underperforms UP_TRI baseline by 13.9pp (23.1% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2152,7 +2152,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810108Z",
+      "last_updated": "2026-12-03T10:05:56.039210Z",
       "insight": "UP_TRI + Choppy regime + FMCG sector underperforms UP_TRI baseline by 38.7pp (18.2% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2179,7 +2179,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810108Z",
+      "last_updated": "2026-12-03T10:05:56.039210Z",
       "insight": "BULL_PROXY + Bear regime underperforms BULL_PROXY baseline by 11.1pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2206,7 +2206,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810109Z",
+      "last_updated": "2026-12-03T10:05:56.039211Z",
       "insight": "BULL_PROXY + Bear regime + Grade B underperforms BULL_PROXY baseline by 11.1pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2233,7 +2233,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810109Z",
+      "last_updated": "2026-12-03T10:05:56.039212Z",
       "insight": "UP_TRI + Bull regime + Infra sector underperforms UP_TRI baseline by 12.0pp (25.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2260,7 +2260,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810110Z",
+      "last_updated": "2026-12-03T10:05:56.039212Z",
       "insight": "UP_TRI + FMCG sector + age=0 underperforms UP_TRI baseline by 11.2pp (50.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2287,7 +2287,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810110Z",
+      "last_updated": "2026-12-03T10:05:56.039213Z",
       "insight": "Chem sector underperforms UP_TRI baseline by 10.2pp (27.3% WR in 33 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2314,7 +2314,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810111Z",
+      "last_updated": "2026-12-03T10:05:56.039214Z",
       "insight": "Chem sector + Grade B underperforms UP_TRI baseline by 10.2pp (27.3% WR in 33 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2341,7 +2341,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810111Z",
+      "last_updated": "2026-12-03T10:05:56.039214Z",
       "insight": "Choppy regime + FMCG sector + age=0 underperforms UP_TRI baseline by 31.1pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2368,7 +2368,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810112Z",
+      "last_updated": "2026-12-03T10:05:56.039215Z",
       "insight": "Bull regime + Chem sector underperforms UP_TRI baseline by 18.6pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2395,7 +2395,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810112Z",
+      "last_updated": "2026-12-03T10:05:56.039215Z",
       "insight": "UP_TRI + Bull regime + Chem sector underperforms UP_TRI baseline by 18.6pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2422,7 +2422,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810113Z",
+      "last_updated": "2026-12-03T10:05:56.039216Z",
       "insight": "Bull regime + Chem sector + Grade B underperforms UP_TRI baseline by 18.6pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2449,7 +2449,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810113Z",
+      "last_updated": "2026-12-03T10:05:56.039217Z",
       "insight": "CapGoods sector + age=0 underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2476,7 +2476,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810114Z",
+      "last_updated": "2026-12-03T10:05:56.039217Z",
       "insight": "CapGoods sector + age=0 + Grade B underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2503,7 +2503,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810114Z",
+      "last_updated": "2026-12-03T10:05:56.039218Z",
       "insight": "UP_TRI + Bear regime + Auto sector underperforms UP_TRI baseline by 35.2pp (0.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2530,7 +2530,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810115Z",
+      "last_updated": "2026-12-03T10:05:56.039219Z",
       "insight": "UP_TRI + CapGoods sector underperforms UP_TRI baseline by 13.5pp (36.8% WR in 19 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2557,7 +2557,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810116Z",
+      "last_updated": "2026-12-03T10:05:56.039220Z",
       "insight": "UP_TRI + CapGoods sector + Grade B underperforms UP_TRI baseline by 13.5pp (36.8% WR in 19 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2584,7 +2584,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810116Z",
+      "last_updated": "2026-12-03T10:05:56.039220Z",
       "insight": "UP_TRI + CapGoods sector + age=0 underperforms UP_TRI baseline by 17.0pp (33.3% WR in 18 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2611,7 +2611,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810117Z",
+      "last_updated": "2026-12-03T10:05:56.039221Z",
       "insight": "Bear regime + Auto sector + age=0 underperforms UP_TRI baseline by 12.6pp (25.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2638,7 +2638,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810117Z",
+      "last_updated": "2026-12-03T10:05:56.039222Z",
       "insight": "CapGoods sector underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2665,7 +2665,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810118Z",
+      "last_updated": "2026-12-03T10:05:56.039222Z",
       "insight": "CapGoods sector + Grade B underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2692,7 +2692,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810118Z",
+      "last_updated": "2026-12-03T10:05:56.039223Z",
       "insight": "Bull regime + IT sector underperforms UP_TRI baseline by 10.9pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2719,7 +2719,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810119Z",
+      "last_updated": "2026-12-03T10:05:56.039224Z",
       "insight": "UP_TRI + Bull regime + IT sector underperforms UP_TRI baseline by 10.9pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2746,7 +2746,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810119Z",
+      "last_updated": "2026-12-03T10:05:56.039224Z",
       "insight": "Bull regime + IT sector + Grade B underperforms UP_TRI baseline by 10.9pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2773,7 +2773,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810120Z",
+      "last_updated": "2026-12-03T10:05:56.039225Z",
       "insight": "UP_TRI + Bear regime + Pharma sector underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2800,7 +2800,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810120Z",
+      "last_updated": "2026-12-03T10:05:56.039226Z",
       "insight": "Bear regime + Energy sector + age=0 underperforms UP_TRI baseline by 15.2pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2827,7 +2827,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810121Z",
+      "last_updated": "2026-12-03T10:05:56.039226Z",
       "insight": "UP_TRI + IT sector + age=0 underperforms UP_TRI baseline by 59.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2854,7 +2854,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810121Z",
+      "last_updated": "2026-12-03T10:05:56.039227Z",
       "insight": "UP_TRI + Choppy regime + Chem sector underperforms UP_TRI baseline by 10.1pp (39.1% WR in 23 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2881,7 +2881,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810122Z",
+      "last_updated": "2026-12-03T10:05:56.039228Z",
       "insight": "IT sector + age=0 underperforms UP_TRI baseline by 33.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate of prop_068.",
@@ -2910,7 +2910,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810122Z",
+      "last_updated": "2026-12-03T10:05:56.039228Z",
       "insight": "IT sector + age=0 + Grade B underperforms UP_TRI baseline by 33.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Same \u2014 IT-broad kill.",
@@ -2939,7 +2939,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810123Z",
+      "last_updated": "2026-12-03T10:05:56.039229Z",
       "insight": "Auto sector underperforms UP_TRI baseline by 11.1pp (50.0% WR in 30 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -2966,7 +2966,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810124Z",
+      "last_updated": "2026-12-03T10:05:56.039230Z",
       "insight": "Choppy regime + Auto sector underperforms UP_TRI baseline by 32.6pp (28.6% WR in 14 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Auto-broad kill destroys UP_TRI\u00d7Auto winners.",
@@ -2995,7 +2995,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810124Z",
+      "last_updated": "2026-12-03T10:05:56.039230Z",
       "insight": "Choppy regime + Auto sector + Grade B underperforms UP_TRI baseline by 27.9pp (33.3% WR in 12 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Auto-broad kill destroys UP_TRI\u00d7Auto winners.",
@@ -3024,7 +3024,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810125Z",
+      "last_updated": "2026-12-03T10:05:56.039231Z",
       "insight": "UP_TRI + Bear regime + age=0 underperforms UP_TRI baseline by 13.2pp (23.5% WR in 34 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3051,7 +3051,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810125Z",
+      "last_updated": "2026-12-03T10:05:56.039232Z",
       "insight": "Bear regime + Pharma sector underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3078,7 +3078,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810126Z",
+      "last_updated": "2026-12-03T10:05:56.039232Z",
       "insight": "Bear regime + Pharma sector + Grade B underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3105,7 +3105,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810126Z",
+      "last_updated": "2026-12-03T10:05:56.039233Z",
       "insight": "UP_TRI + IT sector underperforms UP_TRI baseline by 10.3pp (40.0% WR in 35 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3132,7 +3132,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810127Z",
+      "last_updated": "2026-12-03T10:05:56.039234Z",
       "insight": "UP_TRI + IT sector + Grade B underperforms UP_TRI baseline by 12.9pp (62.5% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3159,7 +3159,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810127Z",
+      "last_updated": "2026-12-03T10:05:56.039234Z",
       "insight": "Choppy regime + Chem sector underperforms UP_TRI baseline by 11.8pp (36.7% WR in 30 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3186,7 +3186,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810128Z",
+      "last_updated": "2026-12-03T10:05:56.039235Z",
       "insight": "Choppy regime + Chem sector + Grade B underperforms UP_TRI baseline by 11.8pp (36.7% WR in 30 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3213,7 +3213,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810128Z",
+      "last_updated": "2026-12-03T10:05:56.039236Z",
       "insight": "Choppy regime + CapGoods sector + age=0 underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3240,7 +3240,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810129Z",
+      "last_updated": "2026-12-03T10:05:56.039236Z",
       "insight": "IT sector underperforms UP_TRI baseline by 11.2pp (38.0% WR in 50 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3267,7 +3267,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810129Z",
+      "last_updated": "2026-12-03T10:05:56.039237Z",
       "insight": "IT sector + Grade B underperforms UP_TRI baseline by 12.9pp (62.5% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3294,7 +3294,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810130Z",
+      "last_updated": "2026-12-03T10:05:56.039238Z",
       "insight": "Choppy regime + IT sector underperforms UP_TRI baseline by 33.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "IT-broad kill. UP_TRI\u00d7IT WR=68.4% n=19 would kill win_003.",
@@ -3323,7 +3323,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810130Z",
+      "last_updated": "2026-12-03T10:05:56.039238Z",
       "insight": "Choppy regime + IT sector + age=0 underperforms UP_TRI baseline by 33.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate; kills UP_TRI\u00d7IT winner.",
@@ -3352,7 +3352,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810131Z",
+      "last_updated": "2026-12-03T10:05:56.039239Z",
       "insight": "UP_TRI + Choppy regime + CapGoods sector underperforms UP_TRI baseline by 10.3pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3379,7 +3379,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810131Z",
+      "last_updated": "2026-12-03T10:05:56.039240Z",
       "insight": "Metal sector + Grade B underperforms UP_TRI baseline by 13.9pp (23.8% WR in 21 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3406,7 +3406,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810132Z",
+      "last_updated": "2026-12-03T10:05:56.039240Z",
       "insight": "Choppy regime + IT sector + Grade B underperforms UP_TRI baseline by 33.8pp (27.3% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Same \u2014 IT-broad kill.",
@@ -3435,7 +3435,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810132Z",
+      "last_updated": "2026-12-03T10:05:56.039241Z",
       "insight": "UP_TRI + Choppy regime + IT sector underperforms UP_TRI baseline by 59.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3462,7 +3462,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810133Z",
+      "last_updated": "2026-12-03T10:05:56.039241Z",
       "insight": "UP_TRI_SA underperforms UP_TRI baseline by 17.6pp (18.2% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3489,7 +3489,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810133Z",
+      "last_updated": "2026-12-03T10:05:56.039242Z",
       "insight": "UP_TRI_SA + age=0 underperforms UP_TRI baseline by 17.6pp (18.2% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3516,7 +3516,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810134Z",
+      "last_updated": "2026-12-03T10:05:56.039243Z",
       "insight": "UP_TRI + age=2 underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3543,7 +3543,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810135Z",
+      "last_updated": "2026-12-03T10:05:56.039244Z",
       "insight": "UP_TRI_SA + Grade B underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3570,7 +3570,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810135Z",
+      "last_updated": "2026-12-03T10:05:56.039244Z",
       "insight": "Infra sector + age=1 underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3597,7 +3597,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810136Z",
+      "last_updated": "2026-12-03T10:05:56.039245Z",
       "insight": "UP_TRI + age=2 + Grade B underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3624,7 +3624,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810136Z",
+      "last_updated": "2026-12-03T10:05:56.039246Z",
       "insight": "UP_TRI_SA + age=0 + Grade B underperforms UP_TRI baseline by 15.8pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3651,7 +3651,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810137Z",
+      "last_updated": "2026-12-03T10:05:56.039246Z",
       "insight": "UP_TRI + Choppy regime + Grade A underperforms UP_TRI baseline by 48.5pp (9.1% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3678,7 +3678,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810138Z",
+      "last_updated": "2026-12-03T10:05:56.039247Z",
       "insight": "UP_TRI + Metal sector + Grade B underperforms UP_TRI baseline by 10.0pp (27.8% WR in 18 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3705,7 +3705,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810138Z",
+      "last_updated": "2026-12-03T10:05:56.039248Z",
       "insight": "Choppy regime + Auto sector + age=0 underperforms UP_TRI baseline by 38.1pp (23.1% WR in 13 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Auto-broad kill. UP_TRI\u00d7Auto WR=64% n=25 would be destroyed.",
@@ -3734,7 +3734,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810139Z",
+      "last_updated": "2026-12-03T10:05:56.039248Z",
       "insight": "UP_TRI + Choppy regime + Infra sector underperforms UP_TRI baseline by 42.0pp (10.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3761,7 +3761,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810139Z",
+      "last_updated": "2026-12-03T10:05:56.039249Z",
       "insight": "DOWN_TRI + Energy sector underperforms DOWN_TRI baseline by 21.5pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3788,7 +3788,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810140Z",
+      "last_updated": "2026-12-03T10:05:56.039250Z",
       "insight": "DOWN_TRI + Choppy regime + Energy sector underperforms DOWN_TRI baseline by 15.6pp (40.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3815,7 +3815,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810140Z",
+      "last_updated": "2026-12-03T10:05:56.039250Z",
       "insight": "DOWN_TRI + Energy sector + age=0 underperforms DOWN_TRI baseline by 21.5pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3842,7 +3842,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810141Z",
+      "last_updated": "2026-12-03T10:05:56.039251Z",
       "insight": "DOWN_TRI + Energy sector + Grade B underperforms DOWN_TRI baseline by 21.5pp (27.3% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3869,7 +3869,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810141Z",
+      "last_updated": "2026-12-03T10:05:56.039251Z",
       "insight": "UP_TRI + Choppy regime + Other sector underperforms UP_TRI baseline by 41.2pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3896,7 +3896,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810142Z",
+      "last_updated": "2026-12-03T10:05:56.039252Z",
       "insight": "DOWN_TRI + Bear regime underperforms DOWN_TRI baseline by 11.5pp (20.0% WR in 20 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3923,7 +3923,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810142Z",
+      "last_updated": "2026-12-03T10:05:56.039253Z",
       "insight": "DOWN_TRI + Bear regime + age=0 underperforms DOWN_TRI baseline by 11.5pp (20.0% WR in 20 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3950,7 +3950,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810143Z",
+      "last_updated": "2026-12-03T10:05:56.039253Z",
       "insight": "DOWN_TRI + Bear regime + Grade B underperforms DOWN_TRI baseline by 11.5pp (20.0% WR in 20 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -3977,7 +3977,7 @@
       "approved_by": "auto_sync_kill_patterns",
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810143Z",
+      "last_updated": "2026-12-03T10:05:56.039254Z",
       "insight": "DOWN_TRI + Bank sector underperforms DOWN_TRI baseline by 19.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4004,7 +4004,7 @@
       "approved_by": "auto_sync_kill_patterns",
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810144Z",
+      "last_updated": "2026-12-03T10:05:56.039255Z",
       "insight": "DOWN_TRI + Bear regime + Bank sector underperforms DOWN_TRI baseline by 19.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4031,7 +4031,7 @@
       "approved_by": "auto_sync_kill_patterns",
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810144Z",
+      "last_updated": "2026-12-03T10:05:56.039255Z",
       "insight": "DOWN_TRI + Bank sector + age=0 underperforms DOWN_TRI baseline by 19.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4058,7 +4058,7 @@
       "approved_by": "auto_sync_kill_patterns",
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810145Z",
+      "last_updated": "2026-12-03T10:05:56.039256Z",
       "insight": "DOWN_TRI + Bank sector + Grade B underperforms DOWN_TRI baseline by 19.0pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4085,7 +4085,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810145Z",
+      "last_updated": "2026-12-03T10:05:56.039257Z",
       "insight": "BULL_PROXY + Choppy regime + Bank sector underperforms BULL_PROXY baseline by 29.1pp (30.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4112,7 +4112,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810146Z",
+      "last_updated": "2026-12-03T10:05:56.039257Z",
       "insight": "BULL_PROXY + Bank sector + age=0 underperforms BULL_PROXY baseline by 22.5pp (40.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4139,7 +4139,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810146Z",
+      "last_updated": "2026-12-03T10:05:56.039258Z",
       "insight": "BULL_PROXY + Choppy regime + Grade B underperforms BULL_PROXY baseline by 30.3pp (36.4% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate of prop_044.",
@@ -4168,7 +4168,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810147Z",
+      "last_updated": "2026-12-03T10:05:56.039259Z",
       "insight": "Choppy regime + Infra sector underperforms UP_TRI baseline by 18.5pp (37.5% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4195,7 +4195,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810147Z",
+      "last_updated": "2026-12-03T10:05:56.039259Z",
       "insight": "UP_TRI + Choppy regime + Auto sector underperforms UP_TRI baseline by 36.2pp (25.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4222,7 +4222,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810148Z",
+      "last_updated": "2026-12-03T10:05:56.039260Z",
       "insight": "BULL_PROXY + Choppy regime underperforms BULL_PROXY baseline by 30.3pp (36.4% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Broad BULL_PROXY kill without regime gate.",
@@ -4251,7 +4251,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810148Z",
+      "last_updated": "2026-12-03T10:05:56.039261Z",
       "insight": "Choppy regime + Infra sector + age=0 underperforms UP_TRI baseline by 18.5pp (37.5% WR in 16 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4278,7 +4278,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810149Z",
+      "last_updated": "2026-12-03T10:05:56.039261Z",
       "insight": "BULL_PROXY + Bank sector underperforms BULL_PROXY baseline by 13.2pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4305,7 +4305,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810150Z",
+      "last_updated": "2026-12-03T10:05:56.039262Z",
       "insight": "BULL_PROXY + Bank sector + Grade B underperforms BULL_PROXY baseline by 13.2pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4332,7 +4332,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810150Z",
+      "last_updated": "2026-12-03T10:05:56.039263Z",
       "insight": "Choppy regime + Infra sector + Grade B underperforms UP_TRI baseline by 20.1pp (33.3% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4359,7 +4359,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810151Z",
+      "last_updated": "2026-12-03T10:05:56.039263Z",
       "insight": "UP_TRI + Choppy regime + Metal sector underperforms UP_TRI baseline by 10.1pp (40.0% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4386,7 +4386,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810151Z",
+      "last_updated": "2026-12-03T10:05:56.039264Z",
       "insight": "UP_TRI + Choppy regime + age=0 underperforms UP_TRI baseline by 46.7pp (29.4% WR in 34 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Duplicate of prop_011.",
@@ -4415,7 +4415,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810152Z",
+      "last_updated": "2026-12-03T10:05:56.039265Z",
       "insight": "Choppy regime + Bank sector + Grade B underperforms UP_TRI baseline by 34.4pp (41.7% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4442,7 +4442,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810152Z",
+      "last_updated": "2026-12-03T10:05:56.039265Z",
       "insight": "Choppy regime + Bank sector underperforms UP_TRI baseline by 29.9pp (46.2% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4469,7 +4469,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810153Z",
+      "last_updated": "2026-12-03T10:05:56.039266Z",
       "insight": "UP_TRI + Choppy regime + Bank sector underperforms UP_TRI baseline by 34.3pp (26.9% WR in 26 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4496,7 +4496,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810153Z",
+      "last_updated": "2026-12-03T10:05:56.039267Z",
       "insight": "UP_TRI + Auto sector + age=0 underperforms UP_TRI baseline by 30.4pp (30.8% WR in 13 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4523,7 +4523,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810154Z",
+      "last_updated": "2026-12-03T10:05:56.039267Z",
       "insight": "Bank sector + age=0 + Grade B underperforms UP_TRI baseline by 34.2pp (41.9% WR in 31 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4550,7 +4550,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810154Z",
+      "last_updated": "2026-12-03T10:05:56.039268Z",
       "insight": "UP_TRI + age=0 + Grade A underperforms UP_TRI baseline by 19.5pp (41.7% WR in 12 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Broad UP_TRI kill, small n=12.",
@@ -4579,7 +4579,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810155Z",
+      "last_updated": "2026-12-03T10:05:56.039269Z",
       "insight": "Bank sector + Grade B underperforms UP_TRI baseline by 32.3pp (43.8% WR in 32 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4606,7 +4606,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810155Z",
+      "last_updated": "2026-12-03T10:05:56.039269Z",
       "insight": "Bank sector + age=0 underperforms UP_TRI baseline by 30.6pp (45.5% WR in 33 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4633,7 +4633,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810156Z",
+      "last_updated": "2026-12-03T10:05:56.039270Z",
       "insight": "Bank sector underperforms UP_TRI baseline by 29.0pp (47.1% WR in 34 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4660,7 +4660,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810156Z",
+      "last_updated": "2026-12-03T10:05:56.039270Z",
       "insight": "UP_TRI + Infra sector underperforms UP_TRI baseline by 13.3pp (37.5% WR in 24 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4687,7 +4687,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810157Z",
+      "last_updated": "2026-12-03T10:05:56.039271Z",
       "insight": "Auto sector + age=0 underperforms UP_TRI baseline by 23.7pp (37.5% WR in 16 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Same \u2014 Auto-broad kill.",
@@ -4716,7 +4716,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810157Z",
+      "last_updated": "2026-12-03T10:05:56.039272Z",
       "insight": "UP_TRI + Bank sector + Grade B underperforms UP_TRI baseline by 19.3pp (41.9% WR in 31 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4743,7 +4743,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810158Z",
+      "last_updated": "2026-12-03T10:05:56.039272Z",
       "insight": "Choppy regime + Other sector + age=0 underperforms UP_TRI baseline by 41.2pp (20.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4770,7 +4770,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810159Z",
+      "last_updated": "2026-12-03T10:05:56.039273Z",
       "insight": "UP_TRI + Bank sector underperforms UP_TRI baseline by 17.1pp (44.1% WR in 34 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4797,7 +4797,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810159Z",
+      "last_updated": "2026-12-03T10:05:56.039274Z",
       "insight": "UP_TRI + Bank sector + age=0 underperforms UP_TRI baseline by 17.1pp (44.1% WR in 34 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4824,7 +4824,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810160Z",
+      "last_updated": "2026-12-03T10:05:56.039274Z",
       "insight": "Auto sector + age=0 + Grade B underperforms UP_TRI baseline by 18.3pp (42.9% WR in 14 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Same \u2014 Auto-broad kill.",
@@ -4853,7 +4853,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810160Z",
+      "last_updated": "2026-12-03T10:05:56.039275Z",
       "insight": "UP_TRI + Grade A underperforms UP_TRI baseline by 10.2pp (47.4% WR in 19 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4880,7 +4880,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810161Z",
+      "last_updated": "2026-12-03T10:05:56.039276Z",
       "insight": "Choppy regime + Pharma sector underperforms UP_TRI baseline by 14.5pp (46.7% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4907,7 +4907,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810161Z",
+      "last_updated": "2026-12-03T10:05:56.039276Z",
       "insight": "Choppy regime + Pharma sector + age=0 underperforms UP_TRI baseline by 14.5pp (46.7% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4934,7 +4934,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810162Z",
+      "last_updated": "2026-12-03T10:05:56.039277Z",
       "insight": "Choppy regime + Pharma sector + Grade B underperforms UP_TRI baseline by 14.5pp (46.7% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -4961,7 +4961,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810162Z",
+      "last_updated": "2026-12-03T10:05:56.039278Z",
       "insight": "Other sector underperforms UP_TRI baseline by 32.3pp (43.8% WR in 16 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "Other sector positive cohort (avg_pnl=+0.77).",
@@ -4990,7 +4990,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810163Z",
+      "last_updated": "2026-12-03T10:05:56.039278Z",
       "insight": "FMCG sector + age=0 + Grade B underperforms UP_TRI baseline by 15.7pp (45.5% WR in 11 trades)",
       "rejected_by": "operator_via_cc",
       "rejection_reason": "FMCG sector profitable. UP_TRI\u00d7FMCG WR=64.7%. Broad FMCG kill destroys cohort.",
@@ -5019,7 +5019,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810163Z",
+      "last_updated": "2026-12-03T10:05:56.039279Z",
       "insight": "FMCG sector + age=0 underperforms UP_TRI baseline by 11.2pp (50.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5046,7 +5046,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810164Z",
+      "last_updated": "2026-12-03T10:05:56.039280Z",
       "insight": "Choppy regime + CapGoods sector underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5073,7 +5073,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810164Z",
+      "last_updated": "2026-12-03T10:05:56.039294Z",
       "insight": "Choppy regime + CapGoods sector + Grade B underperforms UP_TRI baseline by 11.1pp (50.0% WR in 10 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5100,7 +5100,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810165Z",
+      "last_updated": "2026-12-03T10:05:56.039295Z",
       "insight": "DOWN_TRI + Choppy regime underperforms DOWN_TRI baseline by 12.5pp (0.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5127,7 +5127,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810165Z",
+      "last_updated": "2026-12-03T10:05:56.039296Z",
       "insight": "DOWN_TRI + Choppy regime + age=0 underperforms DOWN_TRI baseline by 12.5pp (0.0% WR in 12 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5154,7 +5154,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810166Z",
+      "last_updated": "2026-12-03T10:05:56.039297Z",
       "insight": "DOWN_TRI + Choppy regime + Grade B underperforms DOWN_TRI baseline by 12.5pp (0.0% WR in 11 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5181,7 +5181,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810166Z",
+      "last_updated": "2026-12-03T10:05:56.039297Z",
       "insight": "Bear regime + Energy sector underperforms UP_TRI baseline by 35.2pp (60.0% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced",
       "rejected_by": "operator_via_cc",
@@ -5210,7 +5210,7 @@
       "approved_by": null,
       "rejected_date": "2026-05-13",
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810167Z",
+      "last_updated": "2026-12-03T10:05:56.039298Z",
       "insight": "Bear regime + Energy sector + Grade B underperforms UP_TRI baseline by 35.2pp (60.0% WR in 15 trades)",
       "status_note": "pattern_no_longer_surfaced",
       "rejected_by": "operator_via_cc",
@@ -5239,7 +5239,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810167Z",
+      "last_updated": "2026-12-03T10:05:56.039299Z",
       "insight": "UP_TRI + age=0 + Grade B underperforms UP_TRI baseline by 10.2pp (65.2% WR in 69 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5266,7 +5266,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810168Z",
+      "last_updated": "2026-12-03T10:05:56.039299Z",
       "insight": "UP_TRI + age=0 underperforms UP_TRI baseline by 10.0pp (65.4% WR in 78 trades)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5291,7 +5291,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810168Z",
+      "last_updated": "2026-12-03T10:05:56.039300Z",
       "insight": "Boost pattern win_005 (UP_TRI \u00d7 Pharma \u00d7 Bear) below 70% WR floor 3 days running; latest window 20% (2/10)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5316,7 +5316,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810169Z",
+      "last_updated": "2026-12-03T10:05:56.039301Z",
       "insight": "Boost pattern win_007 (BULL_PROXY \u00d7 any \u00d7 Bear) below 70% WR floor 3 days running; latest window 20% (2/10)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5341,7 +5341,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810169Z",
+      "last_updated": "2026-12-03T10:05:56.039301Z",
       "insight": "Boost pattern win_002 (UP_TRI \u00d7 FMCG \u00d7 Bear) below 70% WR floor 3 days running; latest window 30% (3/10)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5366,7 +5366,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810170Z",
+      "last_updated": "2026-12-03T10:05:56.039302Z",
       "insight": "Boost pattern win_001 (UP_TRI \u00d7 Auto \u00d7 Bear) below 70% WR floor 3 days running; latest window 0% (0/10)",
       "status_note": "pattern_no_longer_surfaced"
     },
@@ -5391,7 +5391,7 @@
       "approved_by": null,
       "rejected_date": null,
       "rejected_reason": null,
-      "last_updated": "2026-12-02T10:05:54.810170Z",
+      "last_updated": "2026-12-03T10:05:56.039302Z",
       "insight": "Boost pattern win_006 (UP_TRI \u00d7 Infra \u00d7 Bear) below 70% WR floor 3 days running; latest window 60% (6/10)",
       "status_note": "pattern_no_longer_surfaced"
     }
