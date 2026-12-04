@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "phase": "EOD",
+  "phase_status": "DEGRADED",
+  "phase_timestamp": "2026-12-04T10:31:12.307619+00:00",
+  "market_date": "2026-12-04",
+  "banner": {
+    "state": "DEGRADED",
+    "color": "orange",
+    "message": "EOD — partial data",
+    "subtext": "3 resolved (2 won, 1 flat)"
+  },
+  "summary": {
+    "total_resolutions_today": 3,
+    "outcomes": {
+      "TARGET_HIT": 0,
+      "STOP_HIT": 0,
+      "DAY6_WIN": 2,
+      "DAY6_LOSS": 0,
+      "DAY6_FLAT": 1
+    },
+    "win_count": 2,
+    "loss_count": 0,
+    "flat_count": 1,
+    "total_pnl_pct": 10.77,
+    "open_positions_count": 2,
+    "pattern_updates": [
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_001",
+        "signal": "UP_TRI",
+        "sector": "Auto",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.6,
+        "window_wins": 6,
+        "window_losses": 4,
+        "window_oldest_date": "2026-10-08",
+        "window_newest_date": "2026-11-11",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_001: UP_TRI × Auto × Bear, last-10 WR 60% (6/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_002",
+        "signal": "UP_TRI",
+        "sector": "FMCG",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.3,
+        "window_wins": 3,
+        "window_losses": 7,
+        "window_oldest_date": "2026-10-01",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_002: UP_TRI × FMCG × Bear, last-10 WR 30% (3/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_005",
+        "signal": "UP_TRI",
+        "sector": "Pharma",
+        "regime": "Bear",
+        "current_tier": "A",
+        "window_size": 10,
+        "window_wr": 0.4,
+        "window_wins": 4,
+        "window_losses": 6,
+        "window_oldest_date": "2026-10-05",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_005: UP_TRI × Pharma × Bear, last-10 WR 40% (4/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_006",
+        "signal": "UP_TRI",
+        "sector": "Infra",
+        "regime": "Bear",
+        "current_tier": "B",
+        "window_size": 10,
+        "window_wr": 0.6,
+        "window_wins": 6,
+        "window_losses": 4,
+        "window_oldest_date": "2026-10-08",
+        "window_newest_date": "2026-11-03",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_006: UP_TRI × Infra × Bear, last-10 WR 60% (6/10) — below 70% floor"
+      },
+      {
+        "kind": "boost_demotion_warning",
+        "pattern_id": "win_007",
+        "signal": "BULL_PROXY",
+        "sector": null,
+        "regime": "Bear",
+        "current_tier": "B",
+        "window_size": 10,
+        "window_wr": 0.5,
+        "window_wins": 5,
+        "window_losses": 5,
+        "window_oldest_date": "2026-10-07",
+        "window_newest_date": "2026-11-06",
+        "threshold_wr": 0.7,
+        "message": "⚠ win_007: BULL_PROXY × any × Bear, last-10 WR 50% (5/10) — below 70% floor"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "sdr_id": "sdr_2026-12-04_EOD_BHARATFORG_UP_TRI",
+      "signal_id": "2026-11-26-BHARATFORG-UP_TRI",
+      "phase": "EOD",
+      "phase_timestamp": "2026-12-04T10:31:12.295766+00:00",
+      "market_date": "2026-12-04",
+      "symbol": "BHARATFORG",
+      "signal_type": "UP_TRI",
+      "direction": "LONG",
+      "sector": "Auto",
+      "regime": "Bull",
+      "age_days": 0,
+      "signal_date": "2026-11-26",
+      "outcome_date": "2026-12-04",
+      "is_sa_variant": false,
+      "origin": null,
+      "outcome": {
+        "outcome": "DAY6_WIN",
+        "result": "EXITED",
+        "exit_type": "DAY6_WIN",
+        "outcome_price": 1840.0,
+        "pnl_pct": 6.85,
+        "r_multiple": 1.07,
+        "mae_pct": 0.0,
+        "mfe_pct": 7.78,
+        "days_to_outcome": 6,
+        "failure_reason": "Gradual move to target — held through full window"
+      },
+      "trade_plan": {
+        "scan_price": 1722.0,
+        "actual_open": null,
+        "entry": 1722.0,
+        "stop": 1612.02,
+        "target": 1941.96,
+        "outcome_price": 1840.0,
+        "atr": 68.08,
+        "score": 7
+      },
+      "evidence": {},
+      "audit": {
+        "composed_by_version": "bridge_v1.0.0",
+        "compose_phase_timestamp": "2026-12-04T10:31:12.295788+00:00"
+      }
+    },
+    {
+      "sdr_id": "sdr_2026-12-04_EOD_SUNPHARMA_BULL_PROXY",
+      "signal_id": "2026-11-26-SUNPHARMA-BULL_PROXY",
+      "phase": "EOD",
+      "phase_timestamp": "2026-12-04T10:31:12.295797+00:00",
+      "market_date": "2026-12-04",
+      "symbol": "SUNPHARMA",
+      "signal_type": "BULL_PROXY",
+      "direction": "LONG",
+      "sector": "Pharma",
+      "regime": "Bull",
+      "age_days": 0,
+      "signal_date": "2026-11-26",
+      "outcome_date": "2026-12-04",
+      "is_sa_variant": false,
+      "origin": null,
+      "outcome": {
+        "outcome": "DAY6_FLAT",
+        "result": "EXITED",
+        "exit_type": "DAY6_FLAT",
+        "outcome_price": 1909.0,
+        "pnl_pct": 0.42,
+        "r_multiple": 0.14,
+        "mae_pct": 1.5,
+        "mfe_pct": 3.63,
+        "days_to_outcome": 6,
+        "failure_reason": "Price moved without volume — false breakout absorbed"
+      },
+      "trade_plan": {
+        "scan_price": 1901.0,
+        "actual_open": null,
+        "entry": 1901.0,
+        "stop": 1842.71,
+        "target": 2017.58,
+        "outcome_price": 1909.0,
+        "atr": 42.65,
+        "score": 5
+      },
+      "evidence": {},
+      "audit": {
+        "composed_by_version": "bridge_v1.0.0",
+        "compose_phase_timestamp": "2026-12-04T10:31:12.295804+00:00"
+      }
+    },
+    {
+      "sdr_id": "sdr_2026-12-04_EOD_TORNTPHARM_BULL_PROXY",
+      "signal_id": "2026-11-26-TORNTPHARM-BULL_PROXY",
+      "phase": "EOD",
+      "phase_timestamp": "2026-12-04T10:31:12.295808+00:00",
+      "market_date": "2026-12-04",
+      "symbol": "TORNTPHARM",
+      "signal_type": "BULL_PROXY",
+      "direction": "LONG",
+      "sector": "Pharma",
+      "regime": "Bull",
+      "age_days": 0,
+      "signal_date": "2026-11-26",
+      "outcome_date": "2026-12-04",
+      "is_sa_variant": false,
+      "origin": null,
+      "outcome": {
+        "outcome": "DAY6_WIN",
+        "result": "EXITED",
+        "exit_type": "DAY6_WIN",
+        "outcome_price": 5067.0,
+        "pnl_pct": 3.5,
+        "r_multiple": 1.19,
+        "mae_pct": 0.0,
+        "mfe_pct": 5.74,
+        "days_to_outcome": 6,
+        "failure_reason": "Gradual move to target — held through full window"
+      },
+      "trade_plan": {
+        "scan_price": 4895.5,
+        "actual_open": null,
+        "entry": 4895.5,
+        "stop": 4751.69,
+        "target": 5183.12,
+        "outcome_price": 5067.0,
+        "atr": 103.84,
+        "score": 5
+      },
+      "evidence": {},
+      "audit": {
+        "composed_by_version": "bridge_v1.0.0",
+        "compose_phase_timestamp": "2026-12-04T10:31:12.295813+00:00"
+      }
+    }
+  ],
+  "open_positions": [
+    {
+      "id": "2026-12-02-SIEMENS-BULL_PROXY",
+      "schema_version": 5,
+      "generation": 1,
+      "data_quality": "live",
+      "date": "2026-12-02",
+      "symbol": "SIEMENS.NS",
+      "sector": "CapGoods",
+      "grade": "B",
+      "signal": "BULL_PROXY",
+      "direction": "LONG",
+      "age": 0,
+      "score": 4,
+      "regime": "Bull",
+      "regime_score": 2,
+      "stock_regime": "Choppy",
+      "vol_q": "Average",
+      "vol_confirm": false,
+      "rs_q": "Neutral",
+      "rs_strong": false,
+      "sec_mom": "Neutral",
+      "sec_leading": false,
+      "bear_bonus": false,
+      "grade_A": false,
+      "scan_price": 3708.6,
+      "scan_time": "03:17 UTC",
+      "pivot_price": 3654.5,
+      "pivot_date": "2026-12-01",
+      "entry": 3708.6,
+      "stop": 3617.68,
+      "atr": 107.87,
+      "exit_date": "2026-12-10",
+      "target_price": 3890.44,
+      "shadow_target": 3981.36,
+      "shadow_outcome": null,
+      "shadow_r_multiple": null,
+      "actual_open": null,
+      "adjusted_rr": null,
+      "entry_valid": null,
+      "gap_pct": null,
+      "outcome": "OPEN",
+      "outcome_date": null,
+      "outcome_price": null,
+      "tracking_start": "2026-12-03",
+      "tracking_end": "2026-12-10",
+      "mfe_pct": 2.25,
+      "mae_pct": 1.2,
+      "days_to_outcome": null,
+      "exit_price": null,
+      "exit_type": null,
+      "exit_date_actual": null,
+      "pnl_pct": null,
+      "pnl_rs": null,
+      "result": "PENDING",
+      "action": "TOOK",
+      "user_action": null,
+      "is_sa": false,
+      "sa_parent_id": null,
+      "sa_parent_outcome": null,
+      "attempt_number": 1,
+      "parent_signal_id": null,
+      "parent_signal": null,
+      "parent_date": null,
+      "parent_result": null,
+      "layer": "MINI",
+      "rejection_reason": null,
+      "scanner_version": "v2.0",
+      "effective_exit_date": "2026-12-10",
+      "day_count": 3
+    },
+    {
+      "id": "2026-12-03-LAURUSLABS-UP_TRI",
+      "schema_version": 5,
+      "generation": 1,
+      "data_quality": "live",
+      "date": "2026-12-03",
+      "symbol": "LAURUSLABS.NS",
+      "sector": "Pharma",
+      "grade": "B",
+      "signal": "UP_TRI",
+      "direction": "LONG",
+      "age": 1,
+      "score": 6,
+      "regime": "Bull",
+      "regime_score": 2,
+      "stock_regime": "Bull",
+      "vol_q": "High",
+      "vol_confirm": true,
+      "rs_q": "Neutral",
+      "rs_strong": false,
+      "sec_mom": "Leading",
+      "sec_leading": true,
+      "bear_bonus": false,
+      "grade_A": false,
+      "scan_price": 2571.4,
+      "scan_time": "03:17 UTC",
+      "pivot_price": 2190.0,
+      "pivot_date": "2026-11-16",
+      "entry": 2571.4,
+      "stop": 2091.6,
+      "atr": 98.4,
+      "exit_date": "2026-12-11",
+      "target_price": 3531.0,
+      "shadow_target": 4010.8,
+      "shadow_outcome": null,
+      "shadow_r_multiple": null,
+      "actual_open": null,
+      "adjusted_rr": null,
+      "entry_valid": null,
+      "gap_pct": null,
+      "outcome": "OPEN",
+      "outcome_date": null,
+      "outcome_price": null,
+      "tracking_start": "2026-12-04",
+      "tracking_end": "2026-12-11",
+      "mfe_pct": 0.8,
+      "mae_pct": 1.88,
+      "days_to_outcome": null,
+      "exit_price": null,
+      "exit_type": null,
+      "exit_date_actual": null,
+      "pnl_pct": null,
+      "pnl_rs": null,
+      "result": "PENDING",
+      "action": "TOOK",
+      "user_action": null,
+      "is_sa": false,
+      "sa_parent_id": null,
+      "sa_parent_outcome": null,
+      "attempt_number": 1,
+      "parent_signal_id": null,
+      "parent_signal": null,
+      "parent_date": null,
+      "parent_result": null,
+      "layer": "MINI",
+      "rejection_reason": null,
+      "scanner_version": "v2.0",
+      "effective_exit_date": "2026-12-11",
+      "day_count": 2
+    }
+  ],
+  "contra": {
+    "schema_version": 1,
+    "active_rules": [
+      {
+        "kill_id": "kill_001",
+        "signal": "DOWN_TRI",
+        "sector": "Bank",
+        "regime": null,
+        "added_date": "2026-04-19",
+        "evidence": {
+          "wr": 0.0,
+          "n": 11,
+          "avg_pnl": -11.12,
+          "avg_mae": 8.46,
+          "avg_mfe": 0.0,
+          "tier": "preliminary"
+        }
+      },
+      {
+        "kill_id": "kill_002",
+        "signal": "DOWN_TRI",
+        "sector": null,
+        "regime": null,
+        "added_date": "2026-05-13",
+        "evidence": {
+          "wr": 0.222,
+          "n": 46,
+          "avg_pnl_pct": -4.74,
+          "avg_r": -0.32,
+          "tier": "validated"
+        }
+      }
+    ],
+    "pending_shadows": [
+      {
+        "id": "contra_2026-10-29-HDFCLIFE-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HDFCLIFE.NS",
+        "sector": "Bank",
+        "regime": "Bear",
+        "date": "2026-10-29"
+      },
+      {
+        "id": "contra_2026-11-27-RECLTD-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "RECLTD.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-WIPRO-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "WIPRO.NS",
+        "sector": "IT",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-TVSMOTOR-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "TVSMOTOR.NS",
+        "sector": "Auto",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-MOTHERSON-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "MOTHERSON.NS",
+        "sector": "Auto",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-DIVISLAB-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "DIVISLAB.NS",
+        "sector": "Pharma",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-BIOCON-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "BIOCON.NS",
+        "sector": "Pharma",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-ALKEM-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "ALKEM.NS",
+        "sector": "Pharma",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-NMDC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "NMDC.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-BPCL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "BPCL.NS",
+        "sector": "Energy",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-NTPC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "NTPC.NS",
+        "sector": "Energy",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-TATAPOWER-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "TATAPOWER.NS",
+        "sector": "Energy",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-ADANIGREEN-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "ADANIGREEN.NS",
+        "sector": "Energy",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-TITAN-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "TITAN.NS",
+        "sector": "FMCG",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-LT-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "LT.NS",
+        "sector": "Infra",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-IRCTC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "IRCTC.NS",
+        "sector": "Other",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-IRFC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "IRFC.NS",
+        "sector": "Other",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-JIOFIN-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "JIOFIN.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-HINDZINC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HINDZINC.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-HINDPETRO-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HINDPETRO.NS",
+        "sector": "Energy",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-VBL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "VBL.NS",
+        "sector": "FMCG",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-RVNL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "RVNL.NS",
+        "sector": "CapGoods",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-27-KEC-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "KEC.NS",
+        "sector": "CapGoods",
+        "regime": "Bull",
+        "date": "2026-11-27"
+      },
+      {
+        "id": "contra_2026-11-30-BANDHANBNK-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "BANDHANBNK.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-MUTHOOTFIN-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "MUTHOOTFIN.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-HINDALCO-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HINDALCO.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-SAIL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SAIL.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-NATIONALUM-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "NATIONALUM.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-HINDCOPPER-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HINDCOPPER.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-PAGEIND-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "PAGEIND.NS",
+        "sector": "FMCG",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-GRSE-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "GRSE.NS",
+        "sector": "CapGoods",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-DEEPAKNTR-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "DEEPAKNTR.NS",
+        "sector": "Chem",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-WHIRLPOOL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "WHIRLPOOL.NS",
+        "sector": "Other",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-TMPV-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "TMPV.NS",
+        "sector": "Auto",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-SUNDARMFIN-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SUNDARMFIN.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-RAMCOCEM-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "RAMCOCEM.NS",
+        "sector": "Infra",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-11-30-SUMICHEM-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SUMICHEM.NS",
+        "sector": "Chem",
+        "regime": "Bull",
+        "date": "2026-11-30"
+      },
+      {
+        "id": "contra_2026-12-01-SAIL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SAIL.NS",
+        "sector": "Metal",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-PAGEIND-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "PAGEIND.NS",
+        "sector": "FMCG",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-BHEL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "BHEL.NS",
+        "sector": "CapGoods",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-SIEMENS-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SIEMENS.NS",
+        "sector": "CapGoods",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-AARTIIND-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "AARTIIND.NS",
+        "sector": "Chem",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-WHIRLPOOL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "WHIRLPOOL.NS",
+        "sector": "Other",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-SUNDARMFIN-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "SUNDARMFIN.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-01-RAMCOCEM-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "RAMCOCEM.NS",
+        "sector": "Infra",
+        "regime": "Bull",
+        "date": "2026-12-01"
+      },
+      {
+        "id": "contra_2026-12-02-HDFCLIFE-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "HDFCLIFE.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-12-02"
+      },
+      {
+        "id": "contra_2026-12-03-ASIANPAINT-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "ASIANPAINT.NS",
+        "sector": "Chem",
+        "regime": "Bull",
+        "date": "2026-12-03"
+      },
+      {
+        "id": "contra_2026-12-03-CAMS-DOWN_TRI",
+        "kill_rule_id": "kill_001",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "CAMS.NS",
+        "sector": "Bank",
+        "regime": "Bull",
+        "date": "2026-12-03"
+      },
+      {
+        "id": "contra_2026-12-03-KPIL-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "KPIL.NS",
+        "sector": "Infra",
+        "regime": "Bull",
+        "date": "2026-12-03"
+      },
+      {
+        "id": "contra_2026-12-04-GMRAIRPORT-DOWN_TRI",
+        "kill_rule_id": "kill_002",
+        "origin_signal_type": "DOWN_TRI",
+        "symbol": "GMRAIRPORT.NS",
+        "sector": "Other",
+        "regime": "Bull",
+        "date": "2026-12-04"
+      }
+    ],
+    "recent_resolutions": [],
+    "alerts_this_cycle": []
+  },
+  "alerts": [
+    {
+      "type": "upstream_warn",
+      "severity": "warning",
+      "message": "Upstream module open_validate reports warn",
+      "evidence": {
+        "module": "open_validate",
+        "status": "warn"
+      }
+    },
+    {
+      "type": "upstream_warn",
+      "severity": "warning",
+      "message": "Upstream module eod_update reports warn",
+      "evidence": {
+        "module": "eod_update",
+        "status": "warn"
+      }
+    }
+  ],
+  "self_queries": [],
+  "upstream_health": {
+    "morning_scan": "ok",
+    "open_validate": "warn",
+    "eod_update": "warn",
+    "outcome_eval": "ok",
+    "pattern_miner": "ok",
+    "rule_proposer": "ok",
+    "contra_tracker": "ok"
+  },
+  "audit": {
+    "bridge_version": "1.0.0",
+    "compose_started_at": "2026-12-04T10:31:12.308259+00:00",
+    "compose_completed_at": "2026-12-04T10:31:12.308262+00:00",
+    "compose_duration_ms": 28,
+    "signal_count_input": 3,
+    "signal_count_output": 3,
+    "queries_total_distinct": 0,
+    "queries_failed": [],
+    "files_read": [
+      "colab_insights",
+      "contra_shadow",
+      "mini_scanner_rules",
+      "patterns",
+      "proposed_rules",
+      "signal_history"
+    ],
+    "warnings": [
+      "DEGRADED load_truth_files:colab_insights.json: FileNotFoundError: output/colab_insights.json"
+    ]
+  }
+}
