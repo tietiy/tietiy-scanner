@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "fetched_at": "03:35 PM IST",
-  "open_positions": 57,
-  "hit_count": 11,
+  "open_positions": 58,
+  "hit_count": 12,
   "probable_count": 0,
-  "exit_due_count": 3,
+  "exit_due_count": 0,
   "fetch_failed": [],
   "results": [
     {
@@ -14,16 +14,16 @@
       "direction": "LONG",
       "entry": 1498.1,
       "stop": 1123.26,
-      "open": 1139.8,
-      "close": 1142.0,
-      "high": 1152.8,
-      "low": 1131.3,
-      "stop_hit": false,
-      "stop_probable": false,
-      "stop_status": "SAFE",
-      "note": "Close \u20b91142.00 | Stop \u20b91123.26 | P&L -0.95R",
-      "pnl_pct": -23.77,
-      "pnl_r": -0.95,
+      "open": 1142.0,
+      "close": 1132.0,
+      "high": 1142.5,
+      "low": 1123.0,
+      "stop_hit": true,
+      "stop_probable": true,
+      "stop_status": "HIT",
+      "note": "Intraday low \u20b91123.00 hit stop \u20b91123.26 \u2014 exit confirmed",
+      "pnl_pct": -24.44,
+      "pnl_r": -0.98,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -35,15 +35,15 @@
       "direction": "LONG",
       "entry": 2607.8,
       "stop": 1845.96,
-      "open": 2185.0,
-      "close": 2224.5,
-      "high": 2251.8,
-      "low": 2185.0,
+      "open": 2225.0,
+      "close": 2224.2,
+      "high": 2262.0,
+      "low": 2188.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92224.50 | Stop \u20b91845.96 | P&L -0.50R",
-      "pnl_pct": -14.7,
+      "note": "Close \u20b92224.20 | Stop \u20b91845.96 | P&L -0.50R",
+      "pnl_pct": -14.71,
       "pnl_r": -0.5,
       "exit_due": false,
       "day_number": 6,
@@ -56,16 +56,16 @@
       "direction": "LONG",
       "entry": 19.95,
       "stop": 16.6,
-      "open": 17.65,
-      "close": 17.4,
-      "high": 17.68,
-      "low": 17.31,
+      "open": 17.25,
+      "close": 17.6,
+      "high": 17.6,
+      "low": 17.04,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b917.40 | Stop \u20b916.60 | P&L -0.76R",
-      "pnl_pct": -12.78,
-      "pnl_r": -0.76,
+      "note": "Close \u20b917.60 | Stop \u20b916.60 | P&L -0.70R",
+      "pnl_pct": -11.78,
+      "pnl_r": -0.7,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -77,16 +77,16 @@
       "direction": "LONG",
       "entry": 1977.4,
       "stop": 1725.16,
-      "open": 1769.0,
-      "close": 1740.0,
+      "open": 1749.0,
+      "close": 1743.8,
       "high": 1769.0,
-      "low": 1731.0,
+      "low": 1730.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91740.00 | Stop \u20b91725.16 | P&L -0.94R",
-      "pnl_pct": -12.01,
-      "pnl_r": -0.94,
+      "note": "Close \u20b91743.80 | Stop \u20b91725.16 | P&L -0.93R",
+      "pnl_pct": -11.81,
+      "pnl_r": -0.93,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -98,16 +98,16 @@
       "direction": "LONG",
       "entry": 262.61,
       "stop": 224.18,
-      "open": 361.05,
-      "close": 365.0,
-      "high": 368.85,
-      "low": 356.4,
+      "open": 365.0,
+      "close": 355.05,
+      "high": 365.0,
+      "low": 354.5,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9365.00 | Stop \u20b9224.18 | P&L +2.66R",
-      "pnl_pct": 38.99,
-      "pnl_r": 2.66,
+      "note": "Close \u20b9355.05 | Stop \u20b9224.18 | P&L +2.41R",
+      "pnl_pct": 35.2,
+      "pnl_r": 2.41,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -119,16 +119,16 @@
       "direction": "LONG",
       "entry": 293.89,
       "stop": 235.84,
-      "open": 188.18,
-      "close": 186.9,
-      "high": 190.37,
-      "low": 185.61,
+      "open": 187.6,
+      "close": 185.9,
+      "high": 187.6,
+      "low": 184.0,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9185.61 hit stop \u20b9235.84 \u2014 exit confirmed",
-      "pnl_pct": -36.4,
-      "pnl_r": -1.84,
+      "note": "Intraday low \u20b9184.00 hit stop \u20b9235.84 \u2014 exit confirmed",
+      "pnl_pct": -36.75,
+      "pnl_r": -1.86,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -140,16 +140,16 @@
       "direction": "LONG",
       "entry": 423.4,
       "stop": 348.52,
-      "open": 350.0,
-      "close": 348.3,
-      "high": 352.2,
-      "low": 343.2,
+      "open": 349.5,
+      "close": 358.0,
+      "high": 362.5,
+      "low": 340.05,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9343.20 hit stop \u20b9348.52 \u2014 exit confirmed",
-      "pnl_pct": -17.74,
-      "pnl_r": -1.0,
+      "note": "Intraday low \u20b9340.05 hit stop \u20b9348.52 \u2014 exit confirmed",
+      "pnl_pct": -15.45,
+      "pnl_r": -0.87,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -161,16 +161,16 @@
       "direction": "LONG",
       "entry": 463.05,
       "stop": 349.05,
-      "open": 442.45,
-      "close": 442.5,
-      "high": 444.7,
-      "low": 440.1,
+      "open": 442.7,
+      "close": 443.2,
+      "high": 446.45,
+      "low": 440.6,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9442.50 | Stop \u20b9349.05 | P&L -0.18R",
-      "pnl_pct": -4.44,
-      "pnl_r": -0.18,
+      "note": "Close \u20b9443.20 | Stop \u20b9349.05 | P&L -0.17R",
+      "pnl_pct": -4.29,
+      "pnl_r": -0.17,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -182,16 +182,16 @@
       "direction": "LONG",
       "entry": 997.65,
       "stop": 793.65,
-      "open": 968.0,
-      "close": 959.0,
-      "high": 970.7,
-      "low": 943.0,
+      "open": 959.0,
+      "close": 963.0,
+      "high": 972.0,
+      "low": 927.8,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9959.00 | Stop \u20b9793.65 | P&L -0.19R",
-      "pnl_pct": -3.87,
-      "pnl_r": -0.19,
+      "note": "Close \u20b9963.00 | Stop \u20b9793.65 | P&L -0.17R",
+      "pnl_pct": -3.47,
+      "pnl_r": -0.17,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -203,16 +203,16 @@
       "direction": "LONG",
       "entry": 1982.5,
       "stop": 1673.31,
-      "open": 1853.0,
-      "close": 1841.2,
-      "high": 1857.9,
-      "low": 1823.1,
+      "open": 1840.0,
+      "close": 1825.3,
+      "high": 1850.7,
+      "low": 1821.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91841.20 | Stop \u20b91673.31 | P&L -0.46R",
-      "pnl_pct": -7.13,
-      "pnl_r": -0.46,
+      "note": "Close \u20b91825.30 | Stop \u20b91673.31 | P&L -0.51R",
+      "pnl_pct": -7.93,
+      "pnl_r": -0.51,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -224,16 +224,16 @@
       "direction": "LONG",
       "entry": 2231.5,
       "stop": 1968.62,
-      "open": 2156.0,
-      "close": 2167.4,
-      "high": 2167.4,
-      "low": 2121.5,
+      "open": 2164.0,
+      "close": 2207.0,
+      "high": 2224.8,
+      "low": 2157.7,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92167.40 | Stop \u20b91968.62 | P&L -0.24R",
-      "pnl_pct": -2.87,
-      "pnl_r": -0.24,
+      "note": "Close \u20b92207.00 | Stop \u20b91968.62 | P&L -0.09R",
+      "pnl_pct": -1.1,
+      "pnl_r": -0.09,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -245,16 +245,16 @@
       "direction": "LONG",
       "entry": 559.55,
       "stop": 474.7,
-      "open": 293.3,
-      "close": 290.3,
-      "high": 294.25,
-      "low": 290.0,
+      "open": 290.1,
+      "close": 283.75,
+      "high": 290.3,
+      "low": 281.15,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9290.00 hit stop \u20b9474.70 \u2014 exit confirmed",
-      "pnl_pct": -48.12,
-      "pnl_r": -3.17,
+      "note": "Intraday low \u20b9281.15 hit stop \u20b9474.70 \u2014 exit confirmed",
+      "pnl_pct": -49.29,
+      "pnl_r": -3.25,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -266,16 +266,16 @@
       "direction": "LONG",
       "entry": 890.9,
       "stop": 739.26,
-      "open": 810.0,
-      "close": 872.75,
-      "high": 880.5,
-      "low": 810.0,
+      "open": 872.0,
+      "close": 860.5,
+      "high": 882.55,
+      "low": 855.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9872.75 | Stop \u20b9739.26 | P&L -0.12R",
-      "pnl_pct": -2.04,
-      "pnl_r": -0.12,
+      "note": "Close \u20b9860.50 | Stop \u20b9739.26 | P&L -0.20R",
+      "pnl_pct": -3.41,
+      "pnl_r": -0.2,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -287,16 +287,16 @@
       "direction": "LONG",
       "entry": 451.2,
       "stop": 376.33,
-      "open": 445.4,
-      "close": 460.6,
-      "high": 465.9,
-      "low": 444.3,
+      "open": 460.0,
+      "close": 449.1,
+      "high": 460.4,
+      "low": 447.4,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9460.60 | Stop \u20b9376.33 | P&L +0.13R",
-      "pnl_pct": 2.08,
-      "pnl_r": 0.13,
+      "note": "Close \u20b9449.10 | Stop \u20b9376.33 | P&L -0.03R",
+      "pnl_pct": -0.47,
+      "pnl_r": -0.03,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -308,16 +308,16 @@
       "direction": "SHORT",
       "entry": 1240.6,
       "stop": 1416.75,
-      "open": 1164.0,
-      "close": 1151.8,
-      "high": 1173.0,
-      "low": 1146.8,
+      "open": 1160.0,
+      "close": 1171.3,
+      "high": 1180.9,
+      "low": 1158.1,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91151.80 | Stop \u20b91416.75 | P&L +0.50R",
-      "pnl_pct": 7.16,
-      "pnl_r": 0.5,
+      "note": "Close \u20b91171.30 | Stop \u20b91416.75 | P&L +0.39R",
+      "pnl_pct": 5.59,
+      "pnl_r": 0.39,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -329,16 +329,16 @@
       "direction": "LONG",
       "entry": 452.5,
       "stop": 411.8,
-      "open": 393.5,
-      "close": 390.5,
-      "high": 395.5,
-      "low": 388.7,
+      "open": 390.5,
+      "close": 387.5,
+      "high": 392.1,
+      "low": 387.5,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9388.70 hit stop \u20b9411.80 \u2014 exit confirmed",
-      "pnl_pct": -13.7,
-      "pnl_r": -1.52,
+      "note": "Intraday low \u20b9387.50 hit stop \u20b9411.80 \u2014 exit confirmed",
+      "pnl_pct": -14.36,
+      "pnl_r": -1.6,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -350,16 +350,16 @@
       "direction": "SHORT",
       "entry": 9543.5,
       "stop": 10247.78,
-      "open": 10293.0,
-      "close": 10170.0,
-      "high": 10345.0,
-      "low": 10119.0,
-      "stop_hit": true,
-      "stop_probable": true,
-      "stop_status": "HIT",
-      "note": "Intraday high \u20b910345.00 hit stop \u20b910247.78 \u2014 exit confirmed",
-      "pnl_pct": -6.56,
-      "pnl_r": -0.89,
+      "open": 10200.0,
+      "close": 10027.0,
+      "high": 10200.0,
+      "low": 9967.0,
+      "stop_hit": false,
+      "stop_probable": false,
+      "stop_status": "SAFE",
+      "note": "Close \u20b910027.00 | Stop \u20b910247.78 | P&L -0.69R",
+      "pnl_pct": -5.07,
+      "pnl_r": -0.69,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -371,16 +371,16 @@
       "direction": "SHORT",
       "entry": 1914.7,
       "stop": 2247.29,
-      "open": 1635.0,
-      "close": 1575.0,
-      "high": 1635.0,
-      "low": 1575.0,
+      "open": 1577.0,
+      "close": 1587.7,
+      "high": 1611.0,
+      "low": 1552.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91575.00 | Stop \u20b92247.29 | P&L +1.02R",
-      "pnl_pct": 17.74,
-      "pnl_r": 1.02,
+      "note": "Close \u20b91587.70 | Stop \u20b92247.29 | P&L +0.98R",
+      "pnl_pct": 17.08,
+      "pnl_r": 0.98,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -392,16 +392,16 @@
       "direction": "LONG",
       "entry": 391.8,
       "stop": 353.36,
-      "open": 520.1,
-      "close": 517.35,
-      "high": 521.0,
-      "low": 513.0,
+      "open": 519.35,
+      "close": 529.95,
+      "high": 537.05,
+      "low": 514.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9517.35 | Stop \u20b9353.36 | P&L +3.27R",
-      "pnl_pct": 32.04,
-      "pnl_r": 3.27,
+      "note": "Close \u20b9529.95 | Stop \u20b9353.36 | P&L +3.59R",
+      "pnl_pct": 35.26,
+      "pnl_r": 3.59,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -413,16 +413,16 @@
       "direction": "LONG",
       "entry": 581.15,
       "stop": 511.78,
-      "open": 410.5,
-      "close": 408.7,
-      "high": 416.8,
-      "low": 405.3,
+      "open": 407.0,
+      "close": 405.15,
+      "high": 409.0,
+      "low": 403.0,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9405.30 hit stop \u20b9511.78 \u2014 exit confirmed",
-      "pnl_pct": -29.67,
-      "pnl_r": -2.49,
+      "note": "Intraday low \u20b9403.00 hit stop \u20b9511.78 \u2014 exit confirmed",
+      "pnl_pct": -30.28,
+      "pnl_r": -2.54,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -434,16 +434,16 @@
       "direction": "LONG",
       "entry": 908.25,
       "stop": 864.62,
-      "open": 1080.0,
-      "close": 1091.1,
-      "high": 1098.0,
-      "low": 1077.2,
+      "open": 1088.0,
+      "close": 1060.5,
+      "high": 1089.0,
+      "low": 1053.4,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91091.10 | Stop \u20b9864.62 | P&L +4.19R",
-      "pnl_pct": 20.13,
-      "pnl_r": 4.19,
+      "note": "Close \u20b91060.50 | Stop \u20b9864.62 | P&L +3.49R",
+      "pnl_pct": 16.76,
+      "pnl_r": 3.49,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -455,16 +455,16 @@
       "direction": "LONG",
       "entry": 1160.9,
       "stop": 1059.76,
-      "open": 1164.0,
-      "close": 1151.8,
-      "high": 1173.0,
-      "low": 1146.8,
+      "open": 1160.0,
+      "close": 1171.3,
+      "high": 1180.9,
+      "low": 1158.1,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91151.80 | Stop \u20b91059.76 | P&L -0.09R",
-      "pnl_pct": -0.78,
-      "pnl_r": -0.09,
+      "note": "Close \u20b91171.30 | Stop \u20b91059.76 | P&L +0.10R",
+      "pnl_pct": 0.9,
+      "pnl_r": 0.1,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -476,16 +476,16 @@
       "direction": "LONG",
       "entry": 1483.9,
       "stop": 1288.66,
-      "open": 911.0,
-      "close": 896.0,
-      "high": 914.3,
-      "low": 886.5,
+      "open": 907.25,
+      "close": 913.9,
+      "high": 925.0,
+      "low": 904.0,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9886.50 hit stop \u20b91288.66 \u2014 exit confirmed",
-      "pnl_pct": -39.62,
-      "pnl_r": -3.01,
+      "note": "Intraday low \u20b9904.00 hit stop \u20b91288.66 \u2014 exit confirmed",
+      "pnl_pct": -38.41,
+      "pnl_r": -2.92,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -497,16 +497,16 @@
       "direction": "LONG",
       "entry": 5194.3,
       "stop": 4412.8,
-      "open": 6201.5,
-      "close": 6148.0,
-      "high": 6256.5,
-      "low": 6100.5,
+      "open": 6190.0,
+      "close": 6160.0,
+      "high": 6239.5,
+      "low": 6144.5,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b96148.00 | Stop \u20b94412.80 | P&L +1.22R",
-      "pnl_pct": 18.36,
-      "pnl_r": 1.22,
+      "note": "Close \u20b96160.00 | Stop \u20b94412.80 | P&L +1.24R",
+      "pnl_pct": 18.59,
+      "pnl_r": 1.24,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -518,16 +518,16 @@
       "direction": "LONG",
       "entry": 9964.0,
       "stop": 8396.33,
-      "open": 9815.0,
-      "close": 9565.0,
-      "high": 9920.0,
-      "low": 9494.0,
+      "open": 9604.0,
+      "close": 9453.0,
+      "high": 9639.5,
+      "low": 9386.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b99565.00 | Stop \u20b98396.33 | P&L -0.25R",
-      "pnl_pct": -4.0,
-      "pnl_r": -0.25,
+      "note": "Close \u20b99453.00 | Stop \u20b98396.33 | P&L -0.33R",
+      "pnl_pct": -5.13,
+      "pnl_r": -0.33,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -539,16 +539,16 @@
       "direction": "LONG",
       "entry": 393.9,
       "stop": 324.93,
-      "open": 264.0,
-      "close": 260.1,
-      "high": 265.85,
-      "low": 257.1,
+      "open": 260.0,
+      "close": 259.0,
+      "high": 260.1,
+      "low": 255.8,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9257.10 hit stop \u20b9324.93 \u2014 exit confirmed",
-      "pnl_pct": -33.97,
-      "pnl_r": -1.94,
+      "note": "Intraday low \u20b9255.80 hit stop \u20b9324.93 \u2014 exit confirmed",
+      "pnl_pct": -34.25,
+      "pnl_r": -1.96,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -561,15 +561,15 @@
       "entry": 947.15,
       "stop": 868.44,
       "open": 915.0,
-      "close": 916.35,
-      "high": 927.0,
-      "low": 908.65,
+      "close": 903.95,
+      "high": 916.4,
+      "low": 888.1,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9916.35 | Stop \u20b9868.44 | P&L -0.39R",
-      "pnl_pct": -3.25,
-      "pnl_r": -0.39,
+      "note": "Close \u20b9903.95 | Stop \u20b9868.44 | P&L -0.55R",
+      "pnl_pct": -4.56,
+      "pnl_r": -0.55,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -581,16 +581,16 @@
       "direction": "LONG",
       "entry": 1443.7,
       "stop": 1389.95,
-      "open": 1841.7,
-      "close": 1878.4,
-      "high": 1880.0,
-      "low": 1825.0,
+      "open": 1881.1,
+      "close": 1901.6,
+      "high": 1902.6,
+      "low": 1866.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91878.40 | Stop \u20b91389.95 | P&L +8.09R",
-      "pnl_pct": 30.11,
-      "pnl_r": 8.09,
+      "note": "Close \u20b91901.60 | Stop \u20b91389.95 | P&L +8.52R",
+      "pnl_pct": 31.72,
+      "pnl_r": 8.52,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -602,16 +602,16 @@
       "direction": "LONG",
       "entry": 1357.6,
       "stop": 1165.53,
-      "open": 1210.0,
-      "close": 1214.3,
-      "high": 1243.0,
-      "low": 1202.2,
+      "open": 1222.0,
+      "close": 1194.5,
+      "high": 1224.0,
+      "low": 1194.5,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91214.30 | Stop \u20b91165.53 | P&L -0.75R",
-      "pnl_pct": -10.56,
-      "pnl_r": -0.75,
+      "note": "Close \u20b91194.50 | Stop \u20b91165.53 | P&L -0.85R",
+      "pnl_pct": -12.01,
+      "pnl_r": -0.85,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -623,16 +623,16 @@
       "direction": "LONG",
       "entry": 286.05,
       "stop": 251.27,
-      "open": 277.3,
-      "close": 276.85,
-      "high": 278.25,
-      "low": 273.05,
+      "open": 276.8,
+      "close": 289.0,
+      "high": 290.4,
+      "low": 272.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9276.85 | Stop \u20b9251.27 | P&L -0.26R",
-      "pnl_pct": -3.22,
-      "pnl_r": -0.26,
+      "note": "Close \u20b9289.00 | Stop \u20b9251.27 | P&L +0.08R",
+      "pnl_pct": 1.03,
+      "pnl_r": 0.08,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -644,16 +644,16 @@
       "direction": "LONG",
       "entry": 333.55,
       "stop": 317.35,
-      "open": 384.0,
-      "close": 393.5,
-      "high": 394.0,
-      "low": 381.0,
+      "open": 395.0,
+      "close": 389.45,
+      "high": 395.0,
+      "low": 383.2,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9393.50 | Stop \u20b9317.35 | P&L +3.70R",
-      "pnl_pct": 17.97,
-      "pnl_r": 3.7,
+      "note": "Close \u20b9389.45 | Stop \u20b9317.35 | P&L +3.45R",
+      "pnl_pct": 16.76,
+      "pnl_r": 3.45,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -665,16 +665,16 @@
       "direction": "LONG",
       "entry": 1282.0,
       "stop": 1105.99,
-      "open": 1197.3,
-      "close": 1184.2,
-      "high": 1202.2,
-      "low": 1170.3,
+      "open": 1191.0,
+      "close": 1207.4,
+      "high": 1210.6,
+      "low": 1180.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91184.20 | Stop \u20b91105.99 | P&L -0.56R",
-      "pnl_pct": -7.63,
-      "pnl_r": -0.56,
+      "note": "Close \u20b91207.40 | Stop \u20b91105.99 | P&L -0.42R",
+      "pnl_pct": -5.82,
+      "pnl_r": -0.42,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -686,16 +686,16 @@
       "direction": "LONG",
       "entry": 3168.5,
       "stop": 2866.2,
-      "open": 2618.0,
-      "close": 2601.0,
-      "high": 2625.1,
-      "low": 2570.0,
+      "open": 2611.1,
+      "close": 2612.9,
+      "high": 2648.2,
+      "low": 2595.0,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b92570.00 hit stop \u20b92866.20 \u2014 exit confirmed",
-      "pnl_pct": -17.91,
-      "pnl_r": -1.88,
+      "note": "Intraday low \u20b92595.00 hit stop \u20b92866.20 \u2014 exit confirmed",
+      "pnl_pct": -17.54,
+      "pnl_r": -1.84,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -707,16 +707,16 @@
       "direction": "LONG",
       "entry": 1749.1,
       "stop": 1653.62,
-      "open": 2068.0,
-      "close": 2065.0,
-      "high": 2096.0,
-      "low": 2043.3,
+      "open": 2076.0,
+      "close": 2122.0,
+      "high": 2123.7,
+      "low": 2069.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92065.00 | Stop \u20b91653.62 | P&L +3.31R",
-      "pnl_pct": 18.06,
-      "pnl_r": 3.31,
+      "note": "Close \u20b92122.00 | Stop \u20b91653.62 | P&L +3.91R",
+      "pnl_pct": 21.32,
+      "pnl_r": 3.91,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -728,16 +728,16 @@
       "direction": "LONG",
       "entry": 181.49,
       "stop": 165.06,
-      "open": 162.5,
-      "close": 160.0,
-      "high": 162.5,
-      "low": 157.75,
+      "open": 159.98,
+      "close": 159.2,
+      "high": 159.98,
+      "low": 156.76,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b9157.75 hit stop \u20b9165.06 \u2014 exit confirmed",
-      "pnl_pct": -11.84,
-      "pnl_r": -1.31,
+      "note": "Intraday low \u20b9156.76 hit stop \u20b9165.06 \u2014 exit confirmed",
+      "pnl_pct": -12.28,
+      "pnl_r": -1.36,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -749,16 +749,16 @@
       "direction": "LONG",
       "entry": 320.0,
       "stop": 303.86,
-      "open": 374.15,
-      "close": 375.95,
-      "high": 378.3,
-      "low": 370.1,
+      "open": 375.0,
+      "close": 371.45,
+      "high": 375.05,
+      "low": 370.35,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9375.95 | Stop \u20b9303.86 | P&L +3.47R",
-      "pnl_pct": 17.48,
-      "pnl_r": 3.47,
+      "note": "Close \u20b9371.45 | Stop \u20b9303.86 | P&L +3.19R",
+      "pnl_pct": 16.08,
+      "pnl_r": 3.19,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -770,16 +770,16 @@
       "direction": "LONG",
       "entry": 3725.6,
       "stop": 3585.47,
-      "open": 3774.0,
-      "close": 3765.0,
-      "high": 3792.2,
-      "low": 3720.0,
+      "open": 3769.0,
+      "close": 3665.0,
+      "high": 3769.1,
+      "low": 3664.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b93765.00 | Stop \u20b93585.47 | P&L +0.28R",
-      "pnl_pct": 1.06,
-      "pnl_r": 0.28,
+      "note": "Close \u20b93665.00 | Stop \u20b93585.47 | P&L -0.43R",
+      "pnl_pct": -1.63,
+      "pnl_r": -0.43,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -791,16 +791,16 @@
       "direction": "LONG",
       "entry": 5076.0,
       "stop": 4554.6,
-      "open": 5450.0,
-      "close": 5364.5,
-      "high": 5550.0,
-      "low": 5332.0,
+      "open": 5403.5,
+      "close": 5198.0,
+      "high": 5425.0,
+      "low": 5181.5,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b95364.50 | Stop \u20b94554.60 | P&L +0.55R",
-      "pnl_pct": 5.68,
-      "pnl_r": 0.55,
+      "note": "Close \u20b95198.00 | Stop \u20b94554.60 | P&L +0.23R",
+      "pnl_pct": 2.4,
+      "pnl_r": 0.23,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -812,16 +812,16 @@
       "direction": "LONG",
       "entry": 1338.6,
       "stop": 1271.4,
-      "open": 1667.0,
-      "close": 1643.0,
-      "high": 1668.8,
-      "low": 1634.9,
+      "open": 1646.9,
+      "close": 1663.0,
+      "high": 1667.4,
+      "low": 1630.7,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91643.00 | Stop \u20b91271.40 | P&L +4.53R",
-      "pnl_pct": 22.74,
-      "pnl_r": 4.53,
+      "note": "Close \u20b91663.00 | Stop \u20b91271.40 | P&L +4.83R",
+      "pnl_pct": 24.23,
+      "pnl_r": 4.83,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -833,16 +833,16 @@
       "direction": "LONG",
       "entry": 2304.9,
       "stop": 1976.29,
-      "open": 2549.0,
-      "close": 2500.0,
-      "high": 2553.7,
-      "low": 2486.0,
+      "open": 2520.0,
+      "close": 2546.0,
+      "high": 2562.7,
+      "low": 2519.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92500.00 | Stop \u20b91976.29 | P&L +0.59R",
-      "pnl_pct": 8.46,
-      "pnl_r": 0.59,
+      "note": "Close \u20b92546.00 | Stop \u20b91976.29 | P&L +0.73R",
+      "pnl_pct": 10.46,
+      "pnl_r": 0.73,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -854,16 +854,16 @@
       "direction": "LONG",
       "entry": 464.0,
       "stop": 390.47,
-      "open": 447.9,
-      "close": 445.8,
-      "high": 452.4,
-      "low": 443.5,
+      "open": 445.4,
+      "close": 437.5,
+      "high": 445.7,
+      "low": 430.65,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9445.80 | Stop \u20b9390.47 | P&L -0.25R",
-      "pnl_pct": -3.92,
-      "pnl_r": -0.25,
+      "note": "Close \u20b9437.50 | Stop \u20b9390.47 | P&L -0.36R",
+      "pnl_pct": -5.71,
+      "pnl_r": -0.36,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -875,16 +875,16 @@
       "direction": "LONG",
       "entry": 1346.7,
       "stop": 1305.2,
-      "open": 1334.9,
-      "close": 1307.6,
-      "high": 1341.4,
-      "low": 1304.8,
+      "open": 1307.5,
+      "close": 1313.3,
+      "high": 1315.4,
+      "low": 1288.2,
       "stop_hit": true,
       "stop_probable": true,
       "stop_status": "HIT",
-      "note": "Intraday low \u20b91304.80 hit stop \u20b91305.20 \u2014 exit confirmed",
-      "pnl_pct": -2.9,
-      "pnl_r": -0.94,
+      "note": "Intraday low \u20b91288.20 hit stop \u20b91305.20 \u2014 exit confirmed",
+      "pnl_pct": -2.48,
+      "pnl_r": -0.8,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -896,16 +896,16 @@
       "direction": "LONG",
       "entry": 1346.7,
       "stop": 1298.85,
-      "open": 1334.9,
-      "close": 1307.6,
-      "high": 1341.4,
-      "low": 1304.8,
-      "stop_hit": false,
-      "stop_probable": false,
-      "stop_status": "SAFE",
-      "note": "Close \u20b91307.60 | Stop \u20b91298.85 | P&L -0.82R",
-      "pnl_pct": -2.9,
-      "pnl_r": -0.82,
+      "open": 1307.5,
+      "close": 1313.3,
+      "high": 1315.4,
+      "low": 1288.2,
+      "stop_hit": true,
+      "stop_probable": true,
+      "stop_status": "HIT",
+      "note": "Intraday low \u20b91288.20 hit stop \u20b91298.85 \u2014 exit confirmed",
+      "pnl_pct": -2.48,
+      "pnl_r": -0.7,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -917,16 +917,16 @@
       "direction": "LONG",
       "entry": 3801.3,
       "stop": 3511.65,
-      "open": 4121.0,
-      "close": 4130.0,
-      "high": 4145.6,
-      "low": 4111.1,
+      "open": 4143.0,
+      "close": 4110.7,
+      "high": 4148.0,
+      "low": 4101.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b94130.00 | Stop \u20b93511.65 | P&L +1.13R",
-      "pnl_pct": 8.65,
-      "pnl_r": 1.13,
+      "note": "Close \u20b94110.70 | Stop \u20b93511.65 | P&L +1.07R",
+      "pnl_pct": 8.14,
+      "pnl_r": 1.07,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -938,16 +938,16 @@
       "direction": "LONG",
       "entry": 1246.0,
       "stop": 1130.03,
-      "open": 1331.1,
-      "close": 1318.3,
-      "high": 1331.1,
-      "low": 1302.0,
+      "open": 1317.1,
+      "close": 1303.6,
+      "high": 1317.7,
+      "low": 1293.2,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91318.30 | Stop \u20b91130.03 | P&L +0.62R",
-      "pnl_pct": 5.8,
-      "pnl_r": 0.62,
+      "note": "Close \u20b91303.60 | Stop \u20b91130.03 | P&L +0.50R",
+      "pnl_pct": 4.62,
+      "pnl_r": 0.5,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -959,16 +959,16 @@
       "direction": "LONG",
       "entry": 1525.7,
       "stop": 1299.57,
-      "open": 1585.6,
-      "close": 1589.2,
-      "high": 1595.0,
-      "low": 1568.9,
+      "open": 1589.2,
+      "close": 1556.4,
+      "high": 1595.9,
+      "low": 1556.4,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91589.20 | Stop \u20b91299.57 | P&L +0.28R",
-      "pnl_pct": 4.16,
-      "pnl_r": 0.28,
+      "note": "Close \u20b91556.40 | Stop \u20b91299.57 | P&L +0.14R",
+      "pnl_pct": 2.01,
+      "pnl_r": 0.14,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -980,16 +980,16 @@
       "direction": "LONG",
       "entry": 2550.0,
       "stop": 2159.22,
-      "open": 2573.8,
-      "close": 2586.8,
-      "high": 2586.8,
-      "low": 2559.0,
+      "open": 2600.0,
+      "close": 2576.3,
+      "high": 2620.6,
+      "low": 2569.9,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92586.80 | Stop \u20b92159.22 | P&L +0.09R",
-      "pnl_pct": 1.44,
-      "pnl_r": 0.09,
+      "note": "Close \u20b92576.30 | Stop \u20b92159.22 | P&L +0.07R",
+      "pnl_pct": 1.03,
+      "pnl_r": 0.07,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -1001,16 +1001,16 @@
       "direction": "LONG",
       "entry": 475.5,
       "stop": 448.68,
-      "open": 479.0,
-      "close": 481.0,
-      "high": 481.95,
-      "low": 471.0,
+      "open": 478.8,
+      "close": 475.5,
+      "high": 484.0,
+      "low": 471.3,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9481.00 | Stop \u20b9448.68 | P&L +0.21R",
-      "pnl_pct": 1.16,
-      "pnl_r": 0.21,
+      "note": "Close \u20b9475.50 | Stop \u20b9448.68 | P&L +0.00R",
+      "pnl_pct": 0.0,
+      "pnl_r": 0.0,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -1022,16 +1022,16 @@
       "direction": "LONG",
       "entry": 304.5,
       "stop": 239.67,
-      "open": 305.9,
-      "close": 303.3,
-      "high": 314.0,
-      "low": 302.2,
+      "open": 304.3,
+      "close": 304.3,
+      "high": 308.1,
+      "low": 302.5,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b9303.30 | Stop \u20b9239.67 | P&L -0.02R",
-      "pnl_pct": -0.39,
-      "pnl_r": -0.02,
+      "note": "Close \u20b9304.30 | Stop \u20b9239.67 | P&L -0.00R",
+      "pnl_pct": -0.07,
+      "pnl_r": -0.0,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -1043,16 +1043,16 @@
       "direction": "LONG",
       "entry": 1416.8,
       "stop": 1176.05,
-      "open": 1449.5,
-      "close": 1450.0,
-      "high": 1477.9,
-      "low": 1446.0,
+      "open": 1457.0,
+      "close": 1468.0,
+      "high": 1476.2,
+      "low": 1453.3,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b91450.00 | Stop \u20b91176.05 | P&L +0.14R",
-      "pnl_pct": 2.34,
-      "pnl_r": 0.14,
+      "note": "Close \u20b91468.00 | Stop \u20b91176.05 | P&L +0.21R",
+      "pnl_pct": 3.61,
+      "pnl_r": 0.21,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -1064,16 +1064,16 @@
       "direction": "LONG",
       "entry": 2749.0,
       "stop": 2211.1,
-      "open": 2510.0,
-      "close": 2524.7,
-      "high": 2579.3,
-      "low": 2505.1,
+      "open": 2535.0,
+      "close": 2485.2,
+      "high": 2535.1,
+      "low": 2472.3,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92524.70 | Stop \u20b92211.10 | P&L -0.42R",
-      "pnl_pct": -8.16,
-      "pnl_r": -0.42,
+      "note": "Close \u20b92485.20 | Stop \u20b92211.10 | P&L -0.49R",
+      "pnl_pct": -9.6,
+      "pnl_r": -0.49,
       "exit_due": false,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
@@ -1085,80 +1085,17 @@
       "direction": "LONG",
       "entry": 13081.0,
       "stop": 10547.09,
-      "open": 13244.0,
-      "close": 13200.0,
-      "high": 13369.0,
-      "low": 12880.0,
+      "open": 13139.0,
+      "close": 12785.0,
+      "high": 13139.0,
+      "low": 12580.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b913200.00 | Stop \u20b910547.09 | P&L +0.05R",
-      "pnl_pct": 0.91,
-      "pnl_r": 0.05,
+      "note": "Close \u20b912785.00 | Stop \u20b910547.09 | P&L -0.12R",
+      "pnl_pct": -2.26,
+      "pnl_r": -0.12,
       "exit_due": false,
-      "day_number": 6,
-      "fetch_time": "03:35 PM IST"
-    },
-    {
-      "symbol": "BHARATFORG.NS",
-      "signal": "UP_TRI",
-      "signal_date": "2026-11-26",
-      "direction": "LONG",
-      "entry": 1722.0,
-      "stop": 1612.02,
-      "open": 1801.0,
-      "close": 1830.0,
-      "high": 1856.0,
-      "low": 1799.0,
-      "stop_hit": false,
-      "stop_probable": false,
-      "stop_status": "SAFE",
-      "note": "Close \u20b91830.00 | Stop \u20b91612.02 | P&L +0.98R",
-      "pnl_pct": 6.27,
-      "pnl_r": 0.98,
-      "exit_due": true,
-      "day_number": 6,
-      "fetch_time": "03:35 PM IST"
-    },
-    {
-      "symbol": "SUNPHARMA.NS",
-      "signal": "BULL_PROXY",
-      "signal_date": "2026-11-26",
-      "direction": "LONG",
-      "entry": 1901.0,
-      "stop": 1842.71,
-      "open": 1901.0,
-      "close": 1900.5,
-      "high": 1905.4,
-      "low": 1885.6,
-      "stop_hit": false,
-      "stop_probable": false,
-      "stop_status": "SAFE",
-      "note": "Close \u20b91900.50 | Stop \u20b91842.71 | P&L -0.01R",
-      "pnl_pct": -0.03,
-      "pnl_r": -0.01,
-      "exit_due": true,
-      "day_number": 6,
-      "fetch_time": "03:35 PM IST"
-    },
-    {
-      "symbol": "TORNTPHARM.NS",
-      "signal": "BULL_PROXY",
-      "signal_date": "2026-11-26",
-      "direction": "LONG",
-      "entry": 4895.5,
-      "stop": 4751.69,
-      "open": 5076.0,
-      "close": 5067.0,
-      "high": 5104.0,
-      "low": 5051.0,
-      "stop_hit": false,
-      "stop_probable": false,
-      "stop_status": "SAFE",
-      "note": "Close \u20b95067.00 | Stop \u20b94751.69 | P&L +1.19R",
-      "pnl_pct": 3.5,
-      "pnl_r": 1.19,
-      "exit_due": true,
       "day_number": 6,
       "fetch_time": "03:35 PM IST"
     },
@@ -1169,16 +1106,16 @@
       "direction": "LONG",
       "entry": 3708.6,
       "stop": 3617.68,
-      "open": 3774.0,
-      "close": 3765.0,
-      "high": 3792.2,
-      "low": 3720.0,
+      "open": 3769.0,
+      "close": 3665.0,
+      "high": 3769.1,
+      "low": 3664.0,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b93765.00 | Stop \u20b93617.68 | P&L +0.62R",
-      "pnl_pct": 1.52,
-      "pnl_r": 0.62,
+      "note": "Close \u20b93665.00 | Stop \u20b93617.68 | P&L -0.48R",
+      "pnl_pct": -1.18,
+      "pnl_r": -0.48,
       "exit_due": false,
       "day_number": 2,
       "fetch_time": "03:35 PM IST"
@@ -1190,16 +1127,100 @@
       "direction": "LONG",
       "entry": 2571.4,
       "stop": 2091.6,
-      "open": 2570.0,
-      "close": 2553.0,
-      "high": 2571.0,
-      "low": 2527.9,
+      "open": 2550.0,
+      "close": 2592.0,
+      "high": 2592.0,
+      "low": 2523.1,
       "stop_hit": false,
       "stop_probable": false,
       "stop_status": "SAFE",
-      "note": "Close \u20b92553.00 | Stop \u20b92091.60 | P&L -0.04R",
-      "pnl_pct": -0.72,
-      "pnl_r": -0.04,
+      "note": "Close \u20b92592.00 | Stop \u20b92091.60 | P&L +0.04R",
+      "pnl_pct": 0.8,
+      "pnl_r": 0.04,
+      "exit_due": false,
+      "day_number": 2,
+      "fetch_time": "03:35 PM IST"
+    },
+    {
+      "symbol": "CESC.NS",
+      "signal": "UP_TRI",
+      "signal_date": "2026-12-04",
+      "direction": "LONG",
+      "entry": 124.48,
+      "stop": 119.73,
+      "open": 124.65,
+      "close": 124.55,
+      "high": 124.95,
+      "low": 122.05,
+      "stop_hit": false,
+      "stop_probable": false,
+      "stop_status": "SAFE",
+      "note": "Close \u20b9124.55 | Stop \u20b9119.73 | P&L +0.01R",
+      "pnl_pct": 0.06,
+      "pnl_r": 0.01,
+      "exit_due": false,
+      "day_number": 2,
+      "fetch_time": "03:35 PM IST"
+    },
+    {
+      "symbol": "BRITANNIA.NS",
+      "signal": "UP_TRI",
+      "signal_date": "2026-12-04",
+      "direction": "LONG",
+      "entry": 4835.6,
+      "stop": 4566.6,
+      "open": 4838.0,
+      "close": 4898.0,
+      "high": 4917.3,
+      "low": 4815.0,
+      "stop_hit": false,
+      "stop_probable": false,
+      "stop_status": "SAFE",
+      "note": "Close \u20b94898.00 | Stop \u20b94566.60 | P&L +0.23R",
+      "pnl_pct": 1.29,
+      "pnl_r": 0.23,
+      "exit_due": false,
+      "day_number": 2,
+      "fetch_time": "03:35 PM IST"
+    },
+    {
+      "symbol": "HAL.NS",
+      "signal": "UP_TRI",
+      "signal_date": "2026-12-04",
+      "direction": "LONG",
+      "entry": 5470.0,
+      "stop": 4512.45,
+      "open": 5470.0,
+      "close": 5452.0,
+      "high": 5507.0,
+      "low": 5432.0,
+      "stop_hit": false,
+      "stop_probable": false,
+      "stop_status": "SAFE",
+      "note": "Close \u20b95452.00 | Stop \u20b94512.45 | P&L -0.02R",
+      "pnl_pct": -0.33,
+      "pnl_r": -0.02,
+      "exit_due": false,
+      "day_number": 2,
+      "fetch_time": "03:35 PM IST"
+    },
+    {
+      "symbol": "ESCORTS.NS",
+      "signal": "UP_TRI",
+      "signal_date": "2026-12-04",
+      "direction": "LONG",
+      "entry": 2620.2,
+      "stop": 2302.58,
+      "open": 2627.0,
+      "close": 2577.2,
+      "high": 2627.0,
+      "low": 2554.0,
+      "stop_hit": false,
+      "stop_probable": false,
+      "stop_status": "SAFE",
+      "note": "Close \u20b92577.20 | Stop \u20b92302.58 | P&L -0.14R",
+      "pnl_pct": -1.64,
+      "pnl_r": -0.14,
       "exit_due": false,
       "day_number": 2,
       "fetch_time": "03:35 PM IST"
@@ -1207,435 +1228,443 @@
   ],
   "ohlc_by_symbol": {
     "COCHINSHIP.NS": {
-      "2026-12-03": {
-        "open": 1139.8,
-        "high": 1152.8,
-        "low": 1131.3,
-        "close": 1142.0
+      "2026-12-04": {
+        "open": 1142.0,
+        "high": 1142.5,
+        "low": 1123.0,
+        "close": 1132.0
       }
     },
     "GRSE.NS": {
-      "2026-12-03": {
-        "open": 2185.0,
-        "high": 2251.8,
-        "low": 2185.0,
-        "close": 2224.5
+      "2026-12-04": {
+        "open": 2225.0,
+        "high": 2262.0,
+        "low": 2188.0,
+        "close": 2224.2
       }
     },
     "YESBANK.NS": {
-      "2026-12-03": {
-        "open": 17.65,
-        "high": 17.68,
-        "low": 17.31,
-        "close": 17.4
+      "2026-12-04": {
+        "open": 17.25,
+        "high": 17.6,
+        "low": 17.04,
+        "close": 17.6
       }
     },
     "COLPAL.NS": {
-      "2026-12-03": {
-        "open": 1769.0,
+      "2026-12-04": {
+        "open": 1749.0,
         "high": 1769.0,
-        "low": 1731.0,
-        "close": 1740.0
+        "low": 1730.9,
+        "close": 1743.8
       }
     },
     "NYKAA.NS": {
-      "2026-12-03": {
-        "open": 361.05,
-        "high": 368.85,
-        "low": 356.4,
-        "close": 365.0
+      "2026-12-04": {
+        "open": 365.0,
+        "high": 365.0,
+        "low": 354.5,
+        "close": 355.05
       }
     },
     "RVNL.NS": {
-      "2026-12-03": {
-        "open": 188.18,
-        "high": 190.37,
-        "low": 185.61,
-        "close": 186.9
+      "2026-12-04": {
+        "open": 187.6,
+        "high": 187.6,
+        "low": 184.0,
+        "close": 185.9
       }
     },
     "SUMICHEM.NS": {
-      "2026-12-03": {
-        "open": 350.0,
-        "high": 352.2,
-        "low": 343.2,
-        "close": 348.3
+      "2026-12-04": {
+        "open": 349.5,
+        "high": 362.5,
+        "low": 340.05,
+        "close": 358.0
       }
     },
     "GNFC.NS": {
-      "2026-12-03": {
-        "open": 442.45,
-        "high": 444.7,
-        "low": 440.1,
-        "close": 442.5
+      "2026-12-04": {
+        "open": 442.7,
+        "high": 446.45,
+        "low": 440.6,
+        "close": 443.2
       }
     },
     "AUBANK.NS": {
-      "2026-12-03": {
-        "open": 968.0,
-        "high": 970.7,
-        "low": 943.0,
-        "close": 959.0
+      "2026-12-04": {
+        "open": 959.0,
+        "high": 972.0,
+        "low": 927.8,
+        "close": 963.0
       }
     },
     "SBILIFE.NS": {
-      "2026-12-03": {
-        "open": 1853.0,
-        "high": 1857.9,
-        "low": 1823.1,
-        "close": 1841.2
+      "2026-12-04": {
+        "open": 1840.0,
+        "high": 1850.7,
+        "low": 1821.9,
+        "close": 1825.3
       }
     },
     "HINDUNILVR.NS": {
-      "2026-12-03": {
-        "open": 2156.0,
-        "high": 2167.4,
-        "low": 2121.5,
-        "close": 2167.4
+      "2026-12-04": {
+        "open": 2164.0,
+        "high": 2224.8,
+        "low": 2157.7,
+        "close": 2207.0
       }
     },
     "KEC.NS": {
-      "2026-12-03": {
-        "open": 293.3,
-        "high": 294.25,
-        "low": 290.0,
-        "close": 290.3
+      "2026-12-04": {
+        "open": 290.1,
+        "high": 290.3,
+        "low": 281.15,
+        "close": 283.75
       }
     },
     "FORTIS.NS": {
-      "2026-12-03": {
-        "open": 810.0,
-        "high": 880.5,
-        "low": 810.0,
-        "close": 872.75
+      "2026-12-04": {
+        "open": 872.0,
+        "high": 882.55,
+        "low": 855.0,
+        "close": 860.5
       }
     },
     "AARTIIND.NS": {
-      "2026-12-03": {
-        "open": 445.4,
-        "high": 465.9,
-        "low": 444.3,
-        "close": 460.6
+      "2026-12-04": {
+        "open": 460.0,
+        "high": 460.4,
+        "low": 447.4,
+        "close": 449.1
       }
     },
     "INFY.NS": {
-      "2026-12-03": {
-        "open": 1164.0,
-        "high": 1173.0,
-        "low": 1146.8,
-        "close": 1151.8
+      "2026-12-04": {
+        "open": 1160.0,
+        "high": 1180.9,
+        "low": 1158.1,
+        "close": 1171.3
       }
     },
     "COALINDIA.NS": {
-      "2026-12-03": {
-        "open": 393.5,
-        "high": 395.5,
-        "low": 388.7,
-        "close": 390.5
+      "2026-12-04": {
+        "open": 390.5,
+        "high": 392.1,
+        "low": 387.5,
+        "close": 387.5
       }
     },
     "BAJAJ-AUTO.NS": {
-      "2026-12-03": {
-        "open": 10293.0,
-        "high": 10345.0,
-        "low": 10119.0,
-        "close": 10170.0
+      "2026-12-04": {
+        "open": 10200.0,
+        "high": 10200.0,
+        "low": 9967.0,
+        "close": 10027.0
       }
     },
     "APLAPOLLO.NS": {
-      "2026-12-03": {
-        "open": 1635.0,
-        "high": 1635.0,
-        "low": 1575.0,
-        "close": 1575.0
+      "2026-12-04": {
+        "open": 1577.0,
+        "high": 1611.0,
+        "low": 1552.0,
+        "close": 1587.7
       }
     },
     "KOTAKBANK.NS": {
-      "2026-12-03": {
-        "open": 520.1,
-        "high": 521.0,
-        "low": 513.0,
-        "close": 517.35
+      "2026-12-04": {
+        "open": 519.35,
+        "high": 537.05,
+        "low": 514.0,
+        "close": 529.95
       }
     },
     "HINDCOPPER.NS": {
-      "2026-12-03": {
-        "open": 410.5,
-        "high": 416.8,
-        "low": 405.3,
-        "close": 408.7
+      "2026-12-04": {
+        "open": 407.0,
+        "high": 409.0,
+        "low": 403.0,
+        "close": 405.15
       }
     },
     "BAJFINANCE.NS": {
-      "2026-12-03": {
-        "open": 1080.0,
-        "high": 1098.0,
-        "low": 1077.2,
-        "close": 1091.1
+      "2026-12-04": {
+        "open": 1088.0,
+        "high": 1089.0,
+        "low": 1053.4,
+        "close": 1060.5
       }
     },
     "TECHM.NS": {
-      "2026-12-03": {
-        "open": 911.0,
-        "high": 914.3,
-        "low": 886.5,
-        "close": 896.0
+      "2026-12-04": {
+        "open": 907.25,
+        "high": 925.0,
+        "low": 904.0,
+        "close": 913.9
       }
     },
     "PERSISTENT.NS": {
-      "2026-12-03": {
-        "open": 6201.5,
-        "high": 6256.5,
-        "low": 6100.5,
-        "close": 6148.0
+      "2026-12-04": {
+        "open": 6190.0,
+        "high": 6239.5,
+        "low": 6144.5,
+        "close": 6160.0
       }
     },
     "OFSS.NS": {
-      "2026-12-03": {
-        "open": 9815.0,
-        "high": 9920.0,
-        "low": 9494.0,
-        "close": 9565.0
+      "2026-12-04": {
+        "open": 9604.0,
+        "high": 9639.5,
+        "low": 9386.0,
+        "close": 9453.0
       }
     },
     "TMPV.NS": {
-      "2026-12-03": {
-        "open": 264.0,
-        "high": 265.85,
-        "low": 257.1,
-        "close": 260.1
+      "2026-12-04": {
+        "open": 260.0,
+        "high": 260.1,
+        "low": 255.8,
+        "close": 259.0
       }
     },
     "SHRIRAMFIN.NS": {
-      "2026-12-03": {
+      "2026-12-04": {
         "open": 915.0,
-        "high": 927.0,
-        "low": 908.65,
-        "close": 916.35
+        "high": 916.4,
+        "low": 888.1,
+        "close": 903.95
       }
     },
     "AUROPHARMA.NS": {
-      "2026-12-03": {
-        "open": 1841.7,
-        "high": 1880.0,
-        "low": 1825.0,
-        "close": 1878.4
+      "2026-12-04": {
+        "open": 1881.1,
+        "high": 1902.6,
+        "low": 1866.9,
+        "close": 1901.6
       }
     },
     "VOLTAS.NS": {
-      "2026-12-03": {
-        "open": 1210.0,
-        "high": 1243.0,
-        "low": 1202.2,
-        "close": 1214.3
+      "2026-12-04": {
+        "open": 1222.0,
+        "high": 1224.0,
+        "low": 1194.5,
+        "close": 1194.5
       }
     },
     "BANKBARODA.NS": {
-      "2026-12-03": {
-        "open": 277.3,
-        "high": 278.25,
-        "low": 273.05,
-        "close": 276.85
+      "2026-12-04": {
+        "open": 276.8,
+        "high": 290.4,
+        "low": 272.9,
+        "close": 289.0
       }
     },
     "ANGELONE.NS": {
-      "2026-12-03": {
-        "open": 384.0,
-        "high": 394.0,
-        "low": 381.0,
-        "close": 393.5
+      "2026-12-04": {
+        "open": 395.0,
+        "high": 395.0,
+        "low": 383.2,
+        "close": 389.45
       }
     },
     "NAUKRI.NS": {
-      "2026-12-03": {
-        "open": 1197.3,
-        "high": 1202.2,
-        "low": 1170.3,
-        "close": 1184.2
+      "2026-12-04": {
+        "open": 1191.0,
+        "high": 1210.6,
+        "low": 1180.0,
+        "close": 1207.4
       }
     },
     "ADANIENT.NS": {
-      "2026-12-03": {
-        "open": 2618.0,
-        "high": 2625.1,
-        "low": 2570.0,
-        "close": 2601.0
+      "2026-12-04": {
+        "open": 2611.1,
+        "high": 2648.2,
+        "low": 2595.0,
+        "close": 2612.9
       }
     },
     "COFORGE.NS": {
-      "2026-12-03": {
-        "open": 2068.0,
-        "high": 2096.0,
-        "low": 2043.3,
-        "close": 2065.0
+      "2026-12-04": {
+        "open": 2076.0,
+        "high": 2123.7,
+        "low": 2069.9,
+        "close": 2122.0
       }
     },
     "SAIL.NS": {
-      "2026-12-03": {
-        "open": 162.5,
-        "high": 162.5,
-        "low": 157.75,
-        "close": 160.0
+      "2026-12-04": {
+        "open": 159.98,
+        "high": 159.98,
+        "low": 156.76,
+        "close": 159.2
       }
     },
     "ETERNAL.NS": {
-      "2026-12-03": {
-        "open": 374.15,
-        "high": 378.3,
-        "low": 370.1,
-        "close": 375.95
+      "2026-12-04": {
+        "open": 375.0,
+        "high": 375.05,
+        "low": 370.35,
+        "close": 371.45
       }
     },
     "SIEMENS.NS": {
-      "2026-12-03": {
-        "open": 3774.0,
-        "high": 3792.2,
-        "low": 3720.0,
-        "close": 3765.0
+      "2026-12-04": {
+        "open": 3769.0,
+        "high": 3769.1,
+        "low": 3664.0,
+        "close": 3665.0
       }
     },
     "JKCEMENT.NS": {
-      "2026-12-03": {
-        "open": 5450.0,
-        "high": 5550.0,
-        "low": 5332.0,
-        "close": 5364.5
+      "2026-12-04": {
+        "open": 5403.5,
+        "high": 5425.0,
+        "low": 5181.5,
+        "close": 5198.0
       }
     },
     "ICICIBANK.NS": {
-      "2026-12-03": {
-        "open": 1667.0,
-        "high": 1668.8,
-        "low": 1634.9,
-        "close": 1643.0
+      "2026-12-04": {
+        "open": 1646.9,
+        "high": 1667.4,
+        "low": 1630.7,
+        "close": 1663.0
       }
     },
     "TCS.NS": {
-      "2026-12-03": {
-        "open": 2549.0,
-        "high": 2553.7,
-        "low": 2486.0,
-        "close": 2500.0
+      "2026-12-04": {
+        "open": 2520.0,
+        "high": 2562.7,
+        "low": 2519.9,
+        "close": 2546.0
       }
     },
     "BHEL.NS": {
-      "2026-12-03": {
-        "open": 447.9,
-        "high": 452.4,
-        "low": 443.5,
-        "close": 445.8
+      "2026-12-04": {
+        "open": 445.4,
+        "high": 445.7,
+        "low": 430.65,
+        "close": 437.5
       }
     },
     "KPIL.NS": {
-      "2026-12-03": {
-        "open": 1334.9,
-        "high": 1341.4,
-        "low": 1304.8,
-        "close": 1307.6
+      "2026-12-04": {
+        "open": 1307.5,
+        "high": 1315.4,
+        "low": 1288.2,
+        "close": 1313.3
       }
     },
     "LT.NS": {
-      "2026-12-03": {
-        "open": 4121.0,
-        "high": 4145.6,
-        "low": 4111.1,
-        "close": 4130.0
+      "2026-12-04": {
+        "open": 4143.0,
+        "high": 4148.0,
+        "low": 4101.0,
+        "close": 4110.7
       }
     },
     "JSWSTEEL.NS": {
-      "2026-12-03": {
-        "open": 1331.1,
-        "high": 1331.1,
-        "low": 1302.0,
-        "close": 1318.3
+      "2026-12-04": {
+        "open": 1317.1,
+        "high": 1317.7,
+        "low": 1293.2,
+        "close": 1303.6
       }
     },
     "PIDILITIND.NS": {
-      "2026-12-03": {
-        "open": 1585.6,
-        "high": 1595.0,
-        "low": 1568.9,
-        "close": 1589.2
+      "2026-12-04": {
+        "open": 1589.2,
+        "high": 1595.9,
+        "low": 1556.4,
+        "close": 1556.4
       }
     },
     "ASIANPAINT.NS": {
-      "2026-12-03": {
-        "open": 2573.8,
-        "high": 2586.8,
-        "low": 2559.0,
-        "close": 2586.8
+      "2026-12-04": {
+        "open": 2600.0,
+        "high": 2620.6,
+        "low": 2569.9,
+        "close": 2576.3
       }
     },
     "BERGEPAINT.NS": {
-      "2026-12-03": {
-        "open": 479.0,
-        "high": 481.95,
-        "low": 471.0,
-        "close": 481.0
+      "2026-12-04": {
+        "open": 478.8,
+        "high": 484.0,
+        "low": 471.3,
+        "close": 475.5
       }
     },
     "VGUARD.NS": {
-      "2026-12-03": {
-        "open": 305.9,
-        "high": 314.0,
-        "low": 302.2,
-        "close": 303.3
+      "2026-12-04": {
+        "open": 304.3,
+        "high": 308.1,
+        "low": 302.5,
+        "close": 304.3
       }
     },
     "UNITDSPR.NS": {
-      "2026-12-03": {
-        "open": 1449.5,
-        "high": 1477.9,
-        "low": 1446.0,
-        "close": 1450.0
+      "2026-12-04": {
+        "open": 1457.0,
+        "high": 1476.2,
+        "low": 1453.3,
+        "close": 1468.0
       }
     },
     "MUTHOOTFIN.NS": {
-      "2026-12-03": {
-        "open": 2510.0,
-        "high": 2579.3,
-        "low": 2505.1,
-        "close": 2524.7
+      "2026-12-04": {
+        "open": 2535.0,
+        "high": 2535.1,
+        "low": 2472.3,
+        "close": 2485.2
       }
     },
     "DIXON.NS": {
-      "2026-12-03": {
-        "open": 13244.0,
-        "high": 13369.0,
-        "low": 12880.0,
-        "close": 13200.0
-      }
-    },
-    "BHARATFORG.NS": {
-      "2026-12-03": {
-        "open": 1801.0,
-        "high": 1856.0,
-        "low": 1799.0,
-        "close": 1830.0
-      }
-    },
-    "SUNPHARMA.NS": {
-      "2026-12-03": {
-        "open": 1901.0,
-        "high": 1905.4,
-        "low": 1885.6,
-        "close": 1900.5
-      }
-    },
-    "TORNTPHARM.NS": {
-      "2026-12-03": {
-        "open": 5076.0,
-        "high": 5104.0,
-        "low": 5051.0,
-        "close": 5067.0
+      "2026-12-04": {
+        "open": 13139.0,
+        "high": 13139.0,
+        "low": 12580.0,
+        "close": 12785.0
       }
     },
     "LAURUSLABS.NS": {
-      "2026-12-03": {
-        "open": 2570.0,
-        "high": 2571.0,
-        "low": 2527.9,
-        "close": 2553.0
+      "2026-12-04": {
+        "open": 2550.0,
+        "high": 2592.0,
+        "low": 2523.1,
+        "close": 2592.0
+      }
+    },
+    "CESC.NS": {
+      "2026-12-04": {
+        "open": 124.65,
+        "high": 124.95,
+        "low": 122.05,
+        "close": 124.55
+      }
+    },
+    "BRITANNIA.NS": {
+      "2026-12-04": {
+        "open": 4838.0,
+        "high": 4917.3,
+        "low": 4815.0,
+        "close": 4898.0
+      }
+    },
+    "HAL.NS": {
+      "2026-12-04": {
+        "open": 5470.0,
+        "high": 5507.0,
+        "low": 5432.0,
+        "close": 5452.0
+      }
+    },
+    "ESCORTS.NS": {
+      "2026-12-04": {
+        "open": 2627.0,
+        "high": 2627.0,
+        "low": 2554.0,
+        "close": 2577.2
       }
     }
   },
