@@ -1,0 +1,56 @@
+{
+  "as_of_date": "2026-12-04",
+  "_metadata": {
+    "concentration_threshold_share": 0.1,
+    "regime_concentration_threshold_share": 0.8,
+    "primary_source": "bridge_state_history/<as_of_date>_EOD.json",
+    "fallback_source": "signal_history.json (filter outcome==OPEN)",
+    "active_source": "primary",
+    "warnings": []
+  },
+  "total_open": 2,
+  "by_signal_type": {
+    "BULL_PROXY": 1,
+    "UP_TRI": 1
+  },
+  "by_sector": {
+    "CapGoods": 1,
+    "Pharma": 1
+  },
+  "by_regime": {
+    "Bull": 2
+  },
+  "regime_concentration": {
+    "triggered": true,
+    "threshold": 0.8,
+    "observed": 1.0,
+    "axis": "by_regime",
+    "dominant_regime": "Bull"
+  },
+  "concentrations": [
+    {
+      "concentration_label": "BULL_PROXY × Bull × CapGoods",
+      "concentration_filter": {
+        "signal_type": "BULL_PROXY",
+        "regime": "Bull",
+        "sector": "CapGoods"
+      },
+      "count": 1,
+      "share": 0.5
+    },
+    {
+      "concentration_label": "UP_TRI × Bull × Pharma",
+      "concentration_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull",
+        "sector": "Pharma"
+      },
+      "count": 1,
+      "share": 0.5
+    }
+  ],
+  "_ext": {},
+  "schema_version": 1,
+  "view_name": "portfolio_exposure",
+  "generated_at": "2026-12-04T22:01:12.104441+05:30"
+}

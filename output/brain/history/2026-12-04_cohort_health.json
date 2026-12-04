@@ -1,0 +1,698 @@
+{
+  "as_of_date": "2026-12-04",
+  "_metadata": {
+    "n_min_for_inclusion": 3,
+    "wilson_confidence": 0.95,
+    "tier_classifier_ref": "doc/brain_design_v1.md §3",
+    "axes_evaluated": [
+      "signal+regime",
+      "signal+sector"
+    ],
+    "source_files": [
+      "signal_history.json"
+    ],
+    "cohort_aggregate_r_multiple_mean": -0.01,
+    "warnings": [
+      {
+        "level": "warn",
+        "code": "r_multiple_under_day6_dominance",
+        "message": "R-multiple thresholds for Tier S/M classification are under review per exit_logic_redesign track (D-8). 35/36 of Apr-27 resolutions exited via Day-6 forced exit, capping observable R-multiple. Tier S/M may underclassify cohorts.",
+        "context": {
+          "decision_ref": "project_anchor_v1.md §7 D-8",
+          "drift_audit_commit": "c278a32",
+          "evidence": "35/36 Apr-27 resolutions via Day-6 forced exit"
+        }
+      }
+    ]
+  },
+  "total_resolved": 467,
+  "baselines": {
+    "BULL_PROXY": {
+      "n": 56,
+      "wr": 0.4107,
+      "avg_pnl_pct": 0.2
+    },
+    "UP_TRI": {
+      "n": 395,
+      "wr": 0.4228,
+      "avg_pnl_pct": 0.1
+    },
+    "UP_TRI_SA": {
+      "n": 16,
+      "wr": 0.375,
+      "avg_pnl_pct": -0.52
+    }
+  },
+  "cohorts": [
+    {
+      "cohort_id": "regime=Bear__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "regime": "Bear"
+      },
+      "n": 16,
+      "wins": 5,
+      "losses": 9,
+      "flat": 2,
+      "wr": 0.3125,
+      "wr_wilson_lower": 0.1416,
+      "avg_pnl_pct": -0.52,
+      "edge_vs_baseline_pp": -9.8,
+      "r_multiple": -0.11,
+      "r_multiple_count": 16,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Bear__signal_type=UP_TRI",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bear"
+      },
+      "n": 147,
+      "wins": 66,
+      "losses": 73,
+      "flat": 8,
+      "wr": 0.449,
+      "wr_wilson_lower": 0.3709,
+      "avg_pnl_pct": -0.18,
+      "edge_vs_baseline_pp": 2.6,
+      "r_multiple": -0.04,
+      "r_multiple_count": 147,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Bear__signal_type=UP_TRI_SA",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "UP_TRI_SA",
+        "regime": "Bear"
+      },
+      "n": 13,
+      "wins": 5,
+      "losses": 7,
+      "flat": 1,
+      "wr": 0.3846,
+      "wr_wilson_lower": 0.1771,
+      "avg_pnl_pct": -0.7,
+      "edge_vs_baseline_pp": 1.0,
+      "r_multiple": 0.03,
+      "r_multiple_count": 13,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Bull__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "regime": "Bull"
+      },
+      "n": 19,
+      "wins": 10,
+      "losses": 6,
+      "flat": 3,
+      "wr": 0.5263,
+      "wr_wilson_lower": 0.3171,
+      "avg_pnl_pct": 0.73,
+      "edge_vs_baseline_pp": 11.6,
+      "r_multiple": 0.31,
+      "r_multiple_count": 19,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Bull__signal_type=UP_TRI",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Bull"
+      },
+      "n": 168,
+      "wins": 76,
+      "losses": 73,
+      "flat": 19,
+      "wr": 0.4524,
+      "wr_wilson_lower": 0.379,
+      "avg_pnl_pct": 0.66,
+      "edge_vs_baseline_pp": 3.0,
+      "r_multiple": 0.05,
+      "r_multiple_count": 168,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Choppy__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "regime": "Choppy"
+      },
+      "n": 21,
+      "wins": 8,
+      "losses": 10,
+      "flat": 3,
+      "wr": 0.381,
+      "wr_wilson_lower": 0.2075,
+      "avg_pnl_pct": 0.28,
+      "edge_vs_baseline_pp": -3.0,
+      "r_multiple": -0.17,
+      "r_multiple_count": 21,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Choppy__signal_type=UP_TRI",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "regime": "Choppy"
+      },
+      "n": 80,
+      "wins": 25,
+      "losses": 46,
+      "flat": 9,
+      "wr": 0.3125,
+      "wr_wilson_lower": 0.2215,
+      "avg_pnl_pct": -0.55,
+      "edge_vs_baseline_pp": -11.0,
+      "r_multiple": -0.11,
+      "r_multiple_count": 80,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "regime=Choppy__signal_type=UP_TRI_SA",
+      "cohort_axis": "signal+regime",
+      "cohort_filter": {
+        "signal_type": "UP_TRI_SA",
+        "regime": "Choppy"
+      },
+      "n": 3,
+      "wins": 1,
+      "losses": 1,
+      "flat": 1,
+      "wr": 0.3333,
+      "wr_wilson_lower": 0.0615,
+      "avg_pnl_pct": 0.27,
+      "edge_vs_baseline_pp": -4.2,
+      "r_multiple": -0.24,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Auto__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Auto"
+      },
+      "n": 3,
+      "wins": 0,
+      "losses": 3,
+      "flat": 0,
+      "wr": 0.0,
+      "wr_wilson_lower": 0.0,
+      "avg_pnl_pct": -2.24,
+      "edge_vs_baseline_pp": -41.1,
+      "r_multiple": -1.0,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Auto__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Auto"
+      },
+      "n": 32,
+      "wins": 13,
+      "losses": 17,
+      "flat": 2,
+      "wr": 0.4062,
+      "wr_wilson_lower": 0.2552,
+      "avg_pnl_pct": 0.15,
+      "edge_vs_baseline_pp": -1.7,
+      "r_multiple": -0.15,
+      "r_multiple_count": 32,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Auto__signal_type=UP_TRI_SA",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI_SA",
+        "sector": "Auto"
+      },
+      "n": 3,
+      "wins": 0,
+      "losses": 3,
+      "flat": 0,
+      "wr": 0.0,
+      "wr_wilson_lower": 0.0,
+      "avg_pnl_pct": -1.75,
+      "edge_vs_baseline_pp": -37.5,
+      "r_multiple": -1.0,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Bank__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Bank"
+      },
+      "n": 9,
+      "wins": 5,
+      "losses": 4,
+      "flat": 0,
+      "wr": 0.5556,
+      "wr_wilson_lower": 0.2666,
+      "avg_pnl_pct": 0.09,
+      "edge_vs_baseline_pp": 14.5,
+      "r_multiple": 0.06,
+      "r_multiple_count": 9,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Bank__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Bank"
+      },
+      "n": 82,
+      "wins": 46,
+      "losses": 30,
+      "flat": 6,
+      "wr": 0.561,
+      "wr_wilson_lower": 0.4532,
+      "avg_pnl_pct": 1.0,
+      "edge_vs_baseline_pp": 13.8,
+      "r_multiple": 0.15,
+      "r_multiple_count": 82,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=CapGoods__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "CapGoods"
+      },
+      "n": 4,
+      "wins": 2,
+      "losses": 1,
+      "flat": 1,
+      "wr": 0.5,
+      "wr_wilson_lower": 0.15,
+      "avg_pnl_pct": 0.67,
+      "edge_vs_baseline_pp": 8.9,
+      "r_multiple": -0.0,
+      "r_multiple_count": 4,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=CapGoods__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "CapGoods"
+      },
+      "n": 15,
+      "wins": 7,
+      "losses": 8,
+      "flat": 0,
+      "wr": 0.4667,
+      "wr_wilson_lower": 0.2481,
+      "avg_pnl_pct": -0.59,
+      "edge_vs_baseline_pp": 4.4,
+      "r_multiple": -0.23,
+      "r_multiple_count": 15,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Chem__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Chem"
+      },
+      "n": 4,
+      "wins": 2,
+      "losses": 1,
+      "flat": 1,
+      "wr": 0.5,
+      "wr_wilson_lower": 0.15,
+      "avg_pnl_pct": 3.3,
+      "edge_vs_baseline_pp": 8.9,
+      "r_multiple": 0.26,
+      "r_multiple_count": 4,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Chem__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Chem"
+      },
+      "n": 28,
+      "wins": 9,
+      "losses": 16,
+      "flat": 3,
+      "wr": 0.3214,
+      "wr_wilson_lower": 0.1793,
+      "avg_pnl_pct": -0.24,
+      "edge_vs_baseline_pp": -10.1,
+      "r_multiple": -0.02,
+      "r_multiple_count": 28,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Consumer__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Consumer"
+      },
+      "n": 3,
+      "wins": 1,
+      "losses": 0,
+      "flat": 2,
+      "wr": 0.3333,
+      "wr_wilson_lower": 0.0615,
+      "avg_pnl_pct": 0.24,
+      "edge_vs_baseline_pp": -9.0,
+      "r_multiple": 0.03,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Energy__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Energy"
+      },
+      "n": 3,
+      "wins": 1,
+      "losses": 1,
+      "flat": 1,
+      "wr": 0.3333,
+      "wr_wilson_lower": 0.0615,
+      "avg_pnl_pct": -0.4,
+      "edge_vs_baseline_pp": -7.7,
+      "r_multiple": -0.05,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Energy__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Energy"
+      },
+      "n": 38,
+      "wins": 12,
+      "losses": 19,
+      "flat": 7,
+      "wr": 0.3158,
+      "wr_wilson_lower": 0.1908,
+      "avg_pnl_pct": -0.22,
+      "edge_vs_baseline_pp": -10.7,
+      "r_multiple": 0.03,
+      "r_multiple_count": 38,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=FMCG__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "FMCG"
+      },
+      "n": 4,
+      "wins": 1,
+      "losses": 2,
+      "flat": 1,
+      "wr": 0.25,
+      "wr_wilson_lower": 0.0456,
+      "avg_pnl_pct": -0.01,
+      "edge_vs_baseline_pp": -16.1,
+      "r_multiple": -0.22,
+      "r_multiple_count": 4,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=FMCG__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "FMCG"
+      },
+      "n": 38,
+      "wins": 17,
+      "losses": 18,
+      "flat": 3,
+      "wr": 0.4474,
+      "wr_wilson_lower": 0.3015,
+      "avg_pnl_pct": -0.08,
+      "edge_vs_baseline_pp": 2.5,
+      "r_multiple": -0.05,
+      "r_multiple_count": 38,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Health__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Health"
+      },
+      "n": 5,
+      "wins": 3,
+      "losses": 2,
+      "flat": 0,
+      "wr": 0.6,
+      "wr_wilson_lower": 0.2307,
+      "avg_pnl_pct": 1.66,
+      "edge_vs_baseline_pp": 18.9,
+      "r_multiple": 0.99,
+      "r_multiple_count": 5,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Health__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Health"
+      },
+      "n": 11,
+      "wins": 4,
+      "losses": 6,
+      "flat": 1,
+      "wr": 0.3636,
+      "wr_wilson_lower": 0.1517,
+      "avg_pnl_pct": -0.1,
+      "edge_vs_baseline_pp": -5.9,
+      "r_multiple": -0.02,
+      "r_multiple_count": 11,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=IT__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "IT"
+      },
+      "n": 3,
+      "wins": 2,
+      "losses": 0,
+      "flat": 1,
+      "wr": 0.6667,
+      "wr_wilson_lower": 0.2077,
+      "avg_pnl_pct": 3.18,
+      "edge_vs_baseline_pp": 25.6,
+      "r_multiple": 0.83,
+      "r_multiple_count": 3,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=IT__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "IT"
+      },
+      "n": 16,
+      "wins": 10,
+      "losses": 6,
+      "flat": 0,
+      "wr": 0.625,
+      "wr_wilson_lower": 0.3864,
+      "avg_pnl_pct": 0.64,
+      "edge_vs_baseline_pp": 20.2,
+      "r_multiple": 0.01,
+      "r_multiple_count": 16,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Infra__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Infra"
+      },
+      "n": 7,
+      "wins": 1,
+      "losses": 5,
+      "flat": 1,
+      "wr": 0.1429,
+      "wr_wilson_lower": 0.0257,
+      "avg_pnl_pct": -2.58,
+      "edge_vs_baseline_pp": -26.8,
+      "r_multiple": -0.65,
+      "r_multiple_count": 7,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Infra__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Infra"
+      },
+      "n": 26,
+      "wins": 13,
+      "losses": 11,
+      "flat": 2,
+      "wr": 0.5,
+      "wr_wilson_lower": 0.3206,
+      "avg_pnl_pct": 0.49,
+      "edge_vs_baseline_pp": 7.7,
+      "r_multiple": 0.04,
+      "r_multiple_count": 26,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Infra__signal_type=UP_TRI_SA",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI_SA",
+        "sector": "Infra"
+      },
+      "n": 4,
+      "wins": 3,
+      "losses": 0,
+      "flat": 1,
+      "wr": 0.75,
+      "wr_wilson_lower": 0.3006,
+      "avg_pnl_pct": 0.74,
+      "edge_vs_baseline_pp": 37.5,
+      "r_multiple": 1.1,
+      "r_multiple_count": 4,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Metal__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Metal"
+      },
+      "n": 7,
+      "wins": 1,
+      "losses": 5,
+      "flat": 1,
+      "wr": 0.1429,
+      "wr_wilson_lower": 0.0257,
+      "avg_pnl_pct": -2.01,
+      "edge_vs_baseline_pp": -26.8,
+      "r_multiple": -0.66,
+      "r_multiple_count": 7,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Metal__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Metal"
+      },
+      "n": 32,
+      "wins": 10,
+      "losses": 20,
+      "flat": 2,
+      "wr": 0.3125,
+      "wr_wilson_lower": 0.1795,
+      "avg_pnl_pct": -0.56,
+      "edge_vs_baseline_pp": -11.0,
+      "r_multiple": -0.03,
+      "r_multiple_count": 32,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Other__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Other"
+      },
+      "n": 33,
+      "wins": 10,
+      "losses": 18,
+      "flat": 5,
+      "wr": 0.303,
+      "wr_wilson_lower": 0.1738,
+      "avg_pnl_pct": -0.56,
+      "edge_vs_baseline_pp": -12.0,
+      "r_multiple": -0.12,
+      "r_multiple_count": 33,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Pharma__signal_type=BULL_PROXY",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "BULL_PROXY",
+        "sector": "Pharma"
+      },
+      "n": 7,
+      "wins": 5,
+      "losses": 1,
+      "flat": 1,
+      "wr": 0.7143,
+      "wr_wilson_lower": 0.3589,
+      "avg_pnl_pct": 2.4,
+      "edge_vs_baseline_pp": 30.4,
+      "r_multiple": 0.65,
+      "r_multiple_count": 7,
+      "tier": "Candidate"
+    },
+    {
+      "cohort_id": "sector=Pharma__signal_type=UP_TRI",
+      "cohort_axis": "signal+sector",
+      "cohort_filter": {
+        "signal_type": "UP_TRI",
+        "sector": "Pharma"
+      },
+      "n": 41,
+      "wins": 15,
+      "losses": 23,
+      "flat": 3,
+      "wr": 0.3659,
+      "wr_wilson_lower": 0.2359,
+      "avg_pnl_pct": -0.15,
+      "edge_vs_baseline_pp": -5.7,
+      "r_multiple": -0.14,
+      "r_multiple_count": 41,
+      "tier": "Candidate"
+    }
+  ],
+  "_ext": {},
+  "schema_version": 1,
+  "view_name": "cohort_health",
+  "generated_at": "2026-12-04T22:01:12.092517+05:30"
+}
